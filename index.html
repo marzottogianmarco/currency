@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currency Strength — Settimana 50 / 2026 · Gianmarco Marzotto</title>
+<meta name="description" content="Questa settimana troviamo al top USD e CAD, seguiti da JPY e GBP. Più deboli AUD ed EUR, con NZD fanalino di coda. Settimana prossima focus sul dollaro anche se ci saranno altri cash rates: FED + CPI, combo devastante.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#12100E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Currency Strength — Settimana 50 / 2026 · Gianmarco Marzotto">
+<meta property="og:description" content="Questa settimana troviamo al top USD e CAD, seguiti da JPY e GBP. Più deboli AUD ed EUR, con NZD fanalino di coda. Settimana prossima focus sul dollaro anche se ci saranno altri cash rates: FED + CPI, combo devastante.">
+<meta property="og:image" content="https://gianmarcomarzotto.com/og-image.jpg">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gianmarcomarzotto.com/currency/">
+<meta property="og:url" content="https://gianmarcomarzotto.com/currency/">
+<link rel="alternate" hreflang="it" href="https://gianmarcomarzotto.com/currency/">
+<link rel="alternate" hreflang="en" href="https://gianmarcomarzotto.com/currency/en/">
+<link rel="icon" href="https://gianmarcomarzotto.com/favicon-32.png">
+<link rel="apple-touch-icon" href="https://gianmarcomarzotto.com/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>:root{
+  --ink:#12100E;--ink-2:#1A1714;--ink-3:#242019;--hair:#332C23;
+  --bone:#F1ECE3;--bone-dim:#D2CABC;--taupe:#9C9482;
+  --brass:#C8A96A;--brass-dim:#8C7645;--oxblood:#96574A;
+  --strong:#93B47C;--ns:#B7BE86;--neutral:#A9A08C;--nw:#C99A7E;--weak:#D07A66;
+  --maxw:1120px;--pad:clamp(1.25rem,5vw,2.5rem);
+  --serif:'Fraunces',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone-dim);font-family:var(--sans);font-size:clamp(1rem,1.05vw,1.08rem);line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--brass);color:var(--ink)}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--bone);font-weight:420;line-height:1.08;letter-spacing:-0.015em;text-wrap:balance}
+p{text-wrap:pretty}
+em{font-style:italic;color:var(--brass)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
+.mono{font-family:var(--mono)}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+
+/* header */
+header.bar{position:sticky;top:0;z-index:50;background:rgba(18,16,14,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.bar-inner{max-width:var(--maxw);margin:0 auto;padding:.85rem var(--pad);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.mark{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;color:var(--bone);text-transform:uppercase;white-space:nowrap}
+.mark span{color:var(--brass)}
+.bar-mid{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe);white-space:nowrap}
+.bar-mid b{color:var(--bone);font-weight:500}
+.bar-right{display:flex;align-items:center;gap:.8rem}
+.lang{display:flex;border:1px solid var(--hair);border-radius:2px;overflow:hidden}
+.lang a{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;padding:.4rem .6rem;color:var(--taupe);transition:color .2s,background .2s}
+.lang a:hover{color:var(--bone)}
+.lang a[aria-current]{background:var(--ink-3);color:var(--brass)}
+.bar-cta{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--brass-dim);color:var(--bone);padding:.5rem .95rem;border-radius:2px;transition:background .25s,color .25s,border-color .25s;white-space:nowrap}
+.bar-cta:hover{background:var(--brass);color:var(--ink);border-color:var(--brass)}
+
+/* hero */
+.hero{position:relative;border-bottom:1px solid var(--hair);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 85% 10%,rgba(200,169,106,.09),transparent 60%);pointer-events:none}
+.hero-grid{max-width:var(--maxw);margin:0 auto;padding:clamp(3rem,7vw,5.5rem) var(--pad) clamp(2.5rem,5vw,4rem);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,4vw,3.5rem);align-items:center;position:relative}
+.hero .eyebrow{display:block;margin-bottom:1.4rem}
+.hero h1{font-size:clamp(2.4rem,5vw,4.1rem);margin-bottom:1.5rem;max-width:15ch}
+.lede{font-size:clamp(1.06rem,1.4vw,1.22rem);color:var(--bone);max-width:52ch;line-height:1.55;margin-bottom:2rem}
+.meta-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.meta{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--taupe);border:1px solid var(--hair);border-radius:2px;padding:.4rem .7rem}
+.meta b{color:var(--bone);font-weight:500}
+
+/* hero scale card */
+.scale-card{border:1px solid var(--brass-dim);border-radius:4px;background:linear-gradient(165deg,var(--ink-2),var(--ink));box-shadow:0 30px 70px -40px rgba(200,169,106,.35);overflow:hidden}
+.sc-top{display:flex;justify-content:space-between;align-items:center;padding:.85rem 1.2rem;border-bottom:1px solid var(--hair);font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+.sc-top .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--brass);margin-right:.55rem;animation:pulse 2.6s infinite}
+.sc-top span:last-child{color:var(--taupe)}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.sc-ends{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--hair)}
+.sc-end{padding:1.2rem 1.2rem 1.1rem}
+.sc-end+.sc-end{border-left:1px solid var(--hair)}
+.sc-end .k{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe)}
+.sc-end .v{display:flex;align-items:baseline;gap:.6rem;margin-top:.35rem}
+.sc-end .code{font-family:var(--serif);font-size:2rem;color:var(--bone);line-height:1}
+.sc-end .num{font-family:var(--mono);font-size:1rem}
+.sc-rows{padding:.9rem 1.2rem 1.1rem;display:flex;flex-direction:column;gap:.55rem}
+.sc-row{display:grid;grid-template-columns:2.6rem 1fr 2rem;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.7rem}
+.sc-row .c{color:var(--bone);letter-spacing:.06em}
+.sc-row .s{text-align:right;color:var(--taupe)}
+
+/* diverging bar */
+.dv{position:relative;height:8px;background:var(--ink-3);border-radius:1px}
+.dv::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--hair)}
+.dv i{position:absolute;top:0;bottom:0;border-radius:1px}
+
+/* sections */
+section.blk{padding:clamp(3.5rem,8vw,5.5rem) 0;border-top:1px solid var(--hair)}
+section.blk:first-of-type{border-top:none}
+section.alt{background:var(--ink-2)}
+.sec-label{display:flex;align-items:baseline;gap:1rem;margin-bottom:1.2rem}
+.sec-label .num{font-family:var(--mono);font-size:.72rem;color:var(--brass-dim);letter-spacing:.1em}
+.blk h2{font-size:clamp(1.85rem,3.4vw,2.8rem);margin-bottom:1.1rem;max-width:24ch}
+.sec-desc{font-size:clamp(1.02rem,1.2vw,1.14rem);color:var(--bone-dim);max-width:64ch}
+.sec-head{margin-bottom:2.6rem}
+
+/* macro drivers */
+.drivers{border-top:1px solid var(--hair)}
+.drv{display:grid;grid-template-columns:9rem 1fr;gap:2rem;padding:1.8rem 0;border-bottom:1px solid var(--hair)}
+.drv-code{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;color:var(--bone);display:flex;flex-direction:column;gap:.55rem;align-items:flex-start}
+.drv h3{font-size:clamp(1.25rem,1.9vw,1.55rem);margin-bottom:.6rem}
+.drv p{color:var(--bone-dim);max-width:72ch}
+
+/* rating chip */
+.chip{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .5rem;border-radius:2px;border:1px solid currentColor;white-space:nowrap}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.r-strong{color:var(--strong)}.r-ns{color:var(--ns)}.r-neutral{color:var(--neutral)}.r-nw{color:var(--nw)}.r-weak{color:var(--weak)}
+.bg-strong{background:var(--strong)}.bg-ns{background:var(--ns)}.bg-neutral{background:var(--neutral)}.bg-nw{background:var(--nw)}.bg-weak{background:var(--weak)}
+
+/* ranking ladder */
+.ladder{border:1px solid var(--hair);border-radius:4px;overflow:hidden;background:var(--ink)}
+.lad-head,.lad-row{display:grid;grid-template-columns:2.2rem 11rem 1fr 4.2rem 6.6rem;gap:1.2rem;align-items:center;padding:1rem 1.4rem}
+.lad-head{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe);border-bottom:1px solid var(--hair);padding-block:.75rem}
+.lad-head .scale{display:flex;justify-content:space-between}
+.lad-row{border-bottom:1px solid var(--hair);transition:background .25s}
+.lad-row:last-child{border-bottom:none}
+.lad-row:hover{background:var(--ink-2)}
+.lad-rank{font-family:var(--mono);font-size:.75rem;color:var(--brass-dim)}
+.lad-id .code{font-family:var(--serif);font-size:1.45rem;color:var(--bone);line-height:1}
+.lad-id .name{font-size:.8rem;color:var(--taupe);margin-top:.2rem}
+.lad-bar .dv{height:10px}
+.lad-bar p{font-size:.86rem;color:var(--taupe);margin-top:.55rem;line-height:1.45}
+.lad-score{font-family:var(--serif);font-size:1.7rem;color:var(--bone);text-align:right;font-variant-numeric:tabular-nums}
+.lad-delta{font-family:var(--mono);font-size:.7rem;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:.35rem}
+.up{color:var(--strong)}.down{color:var(--weak)}.flat{color:var(--taupe)}
+
+/* cards */
+.card{border:1px solid var(--hair);border-radius:4px;background:var(--ink);padding:1.6rem}
+.card-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.card-title{font-family:var(--serif);font-size:1.25rem;color:var(--bone)}
+.card-sub{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.grid-2>*,.stack>*{min-width:0}
+.stack{display:flex;flex-direction:column;gap:1.4rem}
+
+/* trend chart */
+.chart-wrap{position:relative;height:340px}
+.ccy-toggles{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.1rem}
+.ccy-toggles button{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--bone-dim);background:transparent;border:1px solid var(--hair);border-radius:2px;padding:.35rem .6rem;cursor:pointer;display:inline-flex;align-items:center;gap:.45rem;transition:border-color .2s,color .2s,opacity .2s}
+.ccy-toggles button i{width:9px;height:2px;border-radius:1px}
+.ccy-toggles button:hover{border-color:var(--brass-dim);color:var(--bone)}
+.ccy-toggles button[aria-pressed="true"]{border-color:var(--brass);color:var(--bone)}
+.ccy-toggles.focusing button[aria-pressed="false"]{opacity:.45}
+
+/* matrix */
+.matrix-wrap{overflow-x:auto}
+table.matrix{border-collapse:separate;border-spacing:3px;width:100%;font-family:var(--mono);font-size:.72rem}
+.matrix th{color:var(--taupe);font-weight:500;letter-spacing:.08em;padding:.4rem;text-align:center}
+.matrix th.rl{text-align:left;color:var(--bone)}
+.matrix td{text-align:center;padding:.55rem .3rem;border-radius:2px;min-width:2.4rem}
+.matrix td.pos{background:rgba(147,180,124,.16);color:var(--strong)}
+.matrix td.neg{background:rgba(208,122,102,.15);color:var(--weak)}
+.matrix td.zero{background:var(--ink-2);color:var(--taupe)}
+.matrix td.self{background:transparent;color:var(--hair)}
+
+/* distribution */
+.dist-bar{display:flex;height:14px;border-radius:2px;overflow:hidden;gap:2px;margin:.4rem 0 1.4rem}
+.dist-list{display:flex;flex-direction:column;gap:.8rem}
+.dist-item{display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;padding-bottom:.8rem;border-bottom:1px solid var(--hair)}
+.dist-item:last-child{border-bottom:none;padding-bottom:0}
+.dist-item .ccys{font-family:var(--mono);font-size:.74rem;color:var(--bone);letter-spacing:.06em}
+.dist-item .n{font-family:var(--serif);font-size:1.3rem;color:var(--bone)}
+
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:1.4rem}
+.fig{border:1px solid var(--hair);border-radius:4px;overflow:hidden;background:var(--ink)}
+.fig a{display:block}
+.fig img{display:block;width:100%;height:auto;transition:transform .5s}
+.fig a:hover img{transform:scale(1.02)}
+.fig figcaption{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;color:var(--taupe);padding:.8rem 1rem;border-top:1px solid var(--hair)}
+
+/* outlook */
+.outlook{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.ol{border:1px solid var(--hair);border-radius:4px;background:var(--ink);padding:1.6rem 1.6rem 1.4rem;display:flex;flex-direction:column;gap:1rem;position:relative;overflow:hidden;transition:border-color .3s,transform .3s}
+.ol:hover{border-color:var(--brass-dim);transform:translateY(-3px)}
+.ol-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.ol-head .code{font-family:var(--serif);font-size:1.9rem;color:var(--bone);line-height:1}
+.ol-head .name{font-size:.82rem;color:var(--taupe);margin-top:.3rem}
+.ol-head .right{display:flex;flex-direction:column;align-items:flex-end;gap:.45rem}
+.ol-head .sc{font-family:var(--serif);font-size:1.6rem;color:var(--bone);line-height:1}
+.ol-meta{display:flex;gap:.6rem;align-items:center;font-family:var(--mono);font-size:.68rem}
+.ol p{color:var(--bone-dim);font-size:.97rem;flex:1}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;color:var(--bone);border:1px solid var(--brass-dim);border-radius:2px;padding:.4rem .65rem}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brass);animation:pulse 2.6s infinite}
+.ol-bar{position:absolute;left:0;right:0;bottom:0;height:2px}
+
+/* calendar */
+.cal-tools{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.legend{display:flex;gap:1.2rem;flex-wrap:wrap;font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
+.legend span{display:inline-flex;align-items:center;gap:.45rem}
+.imp{width:8px;height:8px;border-radius:50%;display:inline-block;flex:0 0 auto}
+.imp-high{background:var(--weak)}.imp-med{background:var(--brass)}.imp-low{background:var(--hair)}
+.toggle{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bone-dim);background:transparent;border:1px solid var(--hair);border-radius:2px;padding:.45rem .75rem;cursor:pointer;transition:border-color .2s,color .2s}
+.toggle:hover{border-color:var(--brass-dim)}
+.toggle[aria-pressed="true"]{border-color:var(--brass);color:var(--brass)}
+.cal{border:1px solid var(--hair);border-radius:4px;overflow:hidden;background:var(--ink)}
+.cal-day{display:grid;grid-template-columns:11rem 1fr;border-bottom:1px solid var(--hair)}
+.cal-day:last-child{border-bottom:none}
+.cal-date{padding:1.1rem 1.2rem;border-right:1px solid var(--hair);background:var(--ink-2)}
+.cal-date .d{font-family:var(--serif);font-size:1.15rem;color:var(--bone);line-height:1.15}
+.cal-date .w{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe);margin-bottom:.25rem}
+.cal-rows{display:flex;flex-direction:column}
+.ev{display:grid;grid-template-columns:4.2rem 3.4rem 1fr 5rem 5rem;gap:.9rem;align-items:center;padding:.7rem 1.2rem;border-bottom:1px solid var(--hair);font-size:.92rem}
+.ev:last-child{border-bottom:none}
+.ev .t{font-family:var(--mono);font-size:.74rem;color:var(--taupe)}
+.ev .cc{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;color:var(--bone);display:inline-flex;align-items:center;gap:.45rem}
+.ev .name{color:var(--bone-dim)}
+.ev .f,.ev .p{font-family:var(--mono);font-size:.72rem;text-align:right}
+.ev .f{color:var(--bone)}.ev .p{color:var(--taupe)}
+.ev .f small,.ev .p small{display:none}
+.ev.key{background:linear-gradient(90deg,rgba(200,169,106,.09),transparent 70%);box-shadow:inset 2px 0 0 var(--brass)}
+.ev.key .name{color:var(--bone);font-weight:600}
+.ev .tag{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-left:.5rem;white-space:nowrap}
+.cal-head{display:grid;grid-template-columns:11rem 1fr;border-bottom:1px solid var(--hair);font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe)}
+.cal-head>div:first-child{padding:.7rem 1.2rem;border-right:1px solid var(--hair)}
+.cal-head .ev{border:none;padding-block:.7rem;font-size:inherit}
+.cal-head .ev *{font-family:inherit!important;font-size:inherit!important;color:inherit!important}
+.cal.only-high .ev[data-imp="med"],.cal.only-high .ev[data-imp="low"]{display:none}
+.cal.only-high .cal-day.no-high{display:none}
+
+/* watchlist */
+.watch{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.wc{border:1px solid var(--hair);border-radius:4px;background:var(--ink);padding:1.7rem 1.5rem;display:flex;flex-direction:column;gap:.9rem;transition:border-color .3s,transform .3s}
+.wc:hover{border-color:var(--brass-dim);transform:translateY(-3px)}
+.wc .pair{font-family:var(--serif);font-size:2rem;color:var(--bone);line-height:1;letter-spacing:-.01em}
+.wc .vs{display:flex;gap:.5rem;align-items:center;font-family:var(--mono);font-size:.68rem;color:var(--taupe)}
+.wc .vs b{font-weight:500}
+.wc .reason{color:var(--bone-dim);font-size:.95rem}
+.wc .focus{font-family:var(--mono);font-size:.7rem;letter-spacing:.03em;color:var(--brass);line-height:1.55;padding-top:.9rem;border-top:1px solid var(--hair);margin-top:auto}
+.note{margin-top:2.4rem;border:1px solid var(--brass-dim);border-radius:4px;padding:clamp(1.6rem,4vw,2.4rem);background:linear-gradient(160deg,var(--ink-2),var(--ink))}
+.note .eyebrow{display:block;margin-bottom:1rem}
+.note p{font-family:var(--serif);font-size:clamp(1.08rem,1.6vw,1.3rem);color:var(--bone);line-height:1.55;padding-left:1.3rem;border-left:2px solid var(--brass);max-width:72ch}
+
+/* lock (preview) */
+.lock{position:relative;border:1px solid var(--hair);border-radius:4px;overflow:hidden;background:var(--ink)}
+.lock-blur{padding:1.8rem;filter:blur(5px);opacity:.55;user-select:none;pointer-events:none}
+.sk{height:10px;border-radius:2px;background:var(--ink-3);margin-bottom:.8rem}
+.sk.h{height:22px;width:45%;background:var(--hair);margin-bottom:1.1rem}
+.sk-row{display:grid;grid-template-columns:repeat(var(--cols,2),1fr);gap:1.4rem}
+.sk-card{border:1px solid var(--hair);border-radius:4px;padding:1.4rem}
+.lock-cta{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:1.5rem;background:radial-gradient(ellipse at center,rgba(18,16,14,.92) 30%,rgba(18,16,14,.55))}
+.lock-box{text-align:center;max-width:44ch;display:flex;flex-direction:column;align-items:center;gap:.9rem}
+.lock-box svg{width:26px;height:26px;color:var(--brass)}
+.lock-box h3{font-size:clamp(1.3rem,2.2vw,1.7rem)}
+.lock-box p{color:var(--bone-dim);font-size:.96rem}
+.btn{display:inline-flex;align-items:center;gap:.7rem;background:var(--brass);color:var(--ink);font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;font-weight:500;padding:.95rem 1.5rem;border-radius:2px;border:1px solid var(--brass);transition:transform .2s,background .25s,box-shadow .25s}
+.btn:hover{background:#D8BC80;transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(200,169,106,.5)}
+.btn.ghost{background:transparent;color:var(--bone);border-color:var(--brass-dim)}
+.btn.ghost:hover{background:var(--ink-2);box-shadow:none}
+.btn svg{width:15px;height:15px}
+.titles-list{list-style:none;border-top:1px solid var(--hair);margin-bottom:1.4rem}
+.titles-list li{display:grid;grid-template-columns:9rem 1fr;gap:2rem;padding:1.1rem 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.titles-list .c{font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;color:var(--bone)}
+.titles-list .t{font-family:var(--serif);font-size:1.2rem;color:var(--bone)}
+.final{border:1px solid var(--brass-dim);border-radius:4px;padding:clamp(2rem,5vw,3.2rem);background:linear-gradient(160deg,var(--ink-2),var(--ink));display:grid;grid-template-columns:1.4fr auto;gap:2rem;align-items:center}
+.final h2{margin-bottom:.8rem}
+.final p{color:var(--bone-dim);max-width:58ch}
+.final .acts{display:flex;flex-direction:column;gap:.8rem;align-items:stretch}
+
+/* footer */
+footer{border-top:1px solid var(--hair);padding:3rem 0}
+.foot-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2rem}
+.foot-grid .col p,.foot-grid .col a{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;color:var(--taupe);display:block;line-height:2}
+.foot-grid .col a:hover{color:var(--bone)}
+.foot-grid .col p.tagline{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--bone);letter-spacing:0;margin-top:.4rem}
+.foot-legal{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--hair);font-size:.78rem;color:var(--taupe);line-height:1.7;max-width:86ch}
+
+/* reveal */
+.js .rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .rev.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-2,.outlook{grid-template-columns:1fr}
+  .watch{grid-template-columns:1fr}
+  .final{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  .bar-mid{display:none}
+  .bar-cta{display:none}
+  .drv,.titles-list li{grid-template-columns:1fr;gap:.7rem}
+  .drv-code{flex-direction:row;align-items:center}
+  .lad-head{display:none}
+  .lad-row{grid-template-columns:1.6rem 1fr auto;grid-template-areas:"r id sc" "bar bar bar" "bar bar bar";row-gap:.8rem;padding:1.1rem 1.1rem}
+  .lad-rank{grid-area:r}.lad-id{grid-area:id}.lad-bar{grid-area:bar}
+  .lad-score{grid-area:sc;display:flex;align-items:baseline;gap:.7rem}
+  .lad-delta{display:none}
+  .lad-score .dm{display:inline-flex!important}
+  .cal-head{display:none}
+  .cal-day{grid-template-columns:1fr}
+  .cal-date{border-right:none;border-bottom:1px solid var(--hair);display:flex;gap:.8rem;align-items:baseline;padding:.8rem 1.1rem}
+  .cal-date .w{margin:0}
+  .ev{grid-template-columns:3.4rem 1fr;grid-template-areas:"t name" "cc fp";row-gap:.35rem;padding:.8rem 1.1rem}
+  .ev .t{grid-area:t}.ev .name{grid-area:name}.ev .cc{grid-area:cc}
+  .ev .f,.ev .p{text-align:left;display:inline}
+  .ev .fp{grid-area:fp;display:flex;gap:1rem}
+  .ev .f small,.ev .p small{display:inline;color:var(--taupe);margin-right:.3rem}
+  .chart-wrap{height:280px}
+  .ev.nofp .fp{display:none}
+  .note p{font-size:1.02rem}
+  .sk-row{grid-template-columns:1fr}
+}
+@media(min-width:761px){.ev .fp{display:contents}.lad-score .dm{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.js .rev{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-inner">
+<a class="mark" href="https://gianmarcomarzotto.com/">GIANMARCO <span>MARZOTTO</span></a>
+<div class="bar-mid">Currency Strength · <b>W50</b> · 7 dic – 11 dic 2026</div>
+<div class="bar-right"><nav class="lang" aria-label="Language"><a href="./" hreflang="it" aria-current="page">IT</a><a href="en/" hreflang="en">EN</a></nav><a class="bar-cta" href="https://gianmarcomarzotto.com/multiverse/">Entra in Trading Multiverse</a></div>
+</div></header>
+<main>
+<section class="hero"><div class="hero-grid">
+<div>
+<span class="eyebrow rev">Currency Strength · Settimana 50 / 2026</span>
+<h1 class="rev">USD e CAD al top, NZD <em>fanalino di coda</em></h1>
+<p class="lede rev">Questa settimana troviamo al top USD e CAD, seguiti da JPY e GBP. Più deboli AUD ed EUR, con NZD fanalino di coda. Settimana prossima focus sul dollaro anche se ci saranno altri cash rates: FED + CPI, combo devastante.</p>
+<div class="meta-row rev">
+<span class="meta"><b>7 dic – 11 dic 2026</b></span>
+<span class="meta">Pubblicato 5 dicembre 2026</span>
+<span class="meta">FED mer 9 dic · CPI USA gio 10 dic</span>
+</div>
+</div>
+<div class="scale-card rev" aria-label="Scala di forza">
+<div class="sc-top"><span><i class="dot"></i>Anteprima pubblica</span><span>W50</span></div>
+<div class="sc-ends">
+<div class="sc-end"><div class="k">La più forte</div><div class="v"><span class="code">USD</span><span class="num r-strong">+5</span></div></div>
+<div class="sc-end"><div class="k">La più debole</div><div class="v"><span class="code">NZD</span><span class="num r-weak">−6</span></div></div>
+</div>
+<div class="sc-rows"><div class="sc-row"><span class="c">USD</span><div class="dv"><i class="bg-strong" style="left:50.00%;width:31.25%"></i></div><span class="s">+5</span></div><div class="sc-row"><span class="c">CAD</span><div class="dv"><i class="bg-strong" style="left:50.00%;width:31.25%"></i></div><span class="s">+5</span></div><div class="sc-row"><span class="c">JPY</span><div class="dv"><i class="bg-neutral" style="left:50.00%;width:6.25%"></i></div><span class="s">+1</span></div><div class="sc-row"><span class="c">GBP</span><div class="dv"><i class="bg-neutral" style="left:50.00%;width:6.25%"></i></div><span class="s">+1</span></div><div class="sc-row"><span class="c">EUR</span><div class="dv"><i class="bg-neutral" style="left:31.25%;width:18.75%"></i></div><span class="s">−3</span></div><div class="sc-row"><span class="c">AUD</span><div class="dv"><i class="bg-neutral" style="left:31.25%;width:18.75%"></i></div><span class="s">−3</span></div><div class="sc-row"><span class="c">NZD</span><div class="dv"><i class="bg-weak" style="left:12.50%;width:37.50%"></i></div><span class="s">−6</span></div></div>
+</div>
+</div></section>
+<section class="blk"><div class="wrap"><div class="sec-head"><div class="sec-label rev"><span class="num">01</span><span class="eyebrow">Contesto macro</span></div><h2 class="rev">Cosa guida il mercato</h2></div><ul class="titles-list"><li class="rev"><span class="c">USD</span><span class="t">In forma anche con NFP in rallentamento</span></li><li class="rev"><span class="c">CAD</span><span class="t">Dati interni buoni e stabilità verso fine anno</span></li><li class="rev"><span class="c">JPY</span><span class="t">Nessuna novità, tutto ancora fermo</span></li><li class="rev"><span class="c">EUR · GBP</span><span class="t">EUR accusa il colpo, GBP tiene il ritmo</span></li><li class="rev"><span class="c">AUD · NZD</span><span class="t">Stessi livelli, NZD soffre di più</span></li></ul><div class="lock rev"><div class="lock-blur" aria-hidden="true"><div class="sk h"></div><div class="sk" style="width:96%"></div><div class="sk" style="width:88%"></div><div class="sk" style="width:72%;margin-bottom:1.8rem"></div><div class="sk h"></div><div class="sk" style="width:96%"></div><div class="sk" style="width:88%"></div><div class="sk" style="width:72%;margin-bottom:1.8rem"></div></div>
+<div class="lock-cta"><div class="lock-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="1.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><h3>Riservato ai membri</h3><p>Il report completo con analisi, outlook e watchlist è disponibile ogni settimana nella community.</p>
+<a class="btn" href="https://gianmarcomarzotto.com/multiverse/">Entra in Trading Multiverse<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div></div></section><section class="blk alt" id=ranking><div class="wrap"><div class="sec-head"><div class="sec-label rev"><span class="num">02</span><span class="eyebrow">Classifica forza valute</span></div><h2 class="rev">Currency Strength Ranking</h2><p class="sec-desc rev">Score settimanale aggiornato in base ai nuovi dati e alla reazione del mercato. Scala da −8 a +8.</p></div><div class="ladder"><div class="lad-head"><span>#</span><span>Valuta</span><span class="scale"><span>−8</span><span>0</span><span>+8</span></span><span style="text-align:right">Score</span><span style="text-align:right">vs sett. prec.</span></div><div class="lad-row rev">
+<span class="lad-rank">01</span>
+<div class="lad-id"><div style="display:flex;align-items:center;gap:.7rem"><span class="code">USD</span><span class="chip r-strong" title="Strong">Strong</span></div><div class="name">Dollaro USA</div></div>
+<div class="lad-bar"><div class="dv"><i class="bg-strong" style="left:50.00%;width:31.25%"></i></div><p>In forma anche con NFP in rallentamento.</p></div>
+<div class="lad-score">+5<span class="dm mono" style="display:none;font-size:.68rem"><span class="up">▲ da −1</span></span></div>
+<div class="lad-delta"><span class="up">▲ da −1</span></div>
+</div><div class="lad-row rev">
+<span class="lad-rank">02</span>
+<div class="lad-id"><div style="display:flex;align-items:center;gap:.7rem"><span class="code">CAD</span><span class="chip r-strong" title="Strong">Strong</span></div><div class="name">Dollaro canadese</div></div>
+<div class="lad-bar"><div class="dv"><i class="bg-strong" style="left:50.00%;width:31.25%"></i></div><p>Dati interni buoni, buon grado di stabilità.</p></div>
+<div class="lad-score">+5<span class="dm mono" style="display:none;font-size:.68rem"><span class="down">▼ da +6</span></span></div>
+<div class="lad-delta"><span class="down">▼ da +6</span></div>
+</div><div class="lad-row rev">
+<span class="lad-rank">03</span>
+<div class="lad-id"><div style="display:flex;align-items:center;gap:.7rem"><span class="code">JPY</span><span class="chip r-neutral" title="Neutral">Neutral</span></div><div class="name">Yen giapponese</div></div>
+<div class="lad-bar"><div class="dv"><i class="bg-neutral" style="left:50.00%;width:6.25%"></i></div><p>Nessuna novità, tutto ancora fermo.</p></div>
+<div class="lad-score">+1<span class="dm mono" style="display:none;font-size:.68rem"><span class="down">▼ da +4</span></span></div>
+<div class="lad-delta"><span class="down">▼ da +4</span></div>
+</div><div class="lad-row rev">
+<span class="lad-rank">04</span>
+<div class="lad-id"><div style="display:flex;align-items:center;gap:.7rem"><span class="code">GBP</span><span class="chip r-neutral" title="Neutral">Neutral</span></div><div class="name">Sterlina britannica</div></div>
+<div class="lad-bar"><div class="dv"><i class="bg-neutral" style="left:50.00%;width:6.25%"></i></div><p>Mantiene un buon ritmo e non perisce.</p></div>
+<div class="lad-score">+1<span class="dm mono" style="display:none;font-size:.68rem"><span class="up">▲ da −1</span></span></div>
+<div class="lad-delta"><span class="up">▲ da −1</span></div>
+</div><div class="lad-row rev">
+<span class="lad-rank">05</span>
+<div class="lad-id"><div style="display:flex;align-items:center;gap:.7rem"><span class="code">EUR</span><span class="chip r-neutral" title="Neutral">Neutral</span></div><div class="name">Euro</div></div>
+<div class="lad-bar"><div class="dv"><i class="bg-neutral" style="left:31.25%;width:18.75%"></i></div><p>Accusa leggermente il colpo e si indebolisce.</p></div>
+<div class="lad-score">−3<span class="dm mono" style="display:none;font-size:.68rem"><span class="down">▼ da −1</span></span></div>
+<div class="lad-delta"><span class="down">▼ da −1</span></div>
+</div><div class="lad-row rev">
+<span class="lad-rank">06</span>
+<div class="lad-id"><div style="display:flex;align-items:center;gap:.7rem"><span class="code">AUD</span><span class="chip r-neutral" title="Neutral">Neutral</span></div><div class="name">Dollaro australiano</div></div>
+<div class="lad-bar"><div class="dv"><i class="bg-neutral" style="left:31.25%;width:18.75%"></i></div><p>Sugli stessi livelli dell&#x27;NZD. Beta currency.</p></div>
+<div class="lad-score">−3<span class="dm mono" style="display:none;font-size:.68rem"><span class="up">▲ da −6</span></span></div>
+<div class="lad-delta"><span class="up">▲ da −6</span></div>
+</div><div class="lad-row rev">
+<span class="lad-rank">07</span>
+<div class="lad-id"><div style="display:flex;align-items:center;gap:.7rem"><span class="code">NZD</span><span class="chip r-weak" title="Weak">Weak</span></div><div class="name">Dollaro neozelandese</div></div>
+<div class="lad-bar"><div class="dv"><i class="bg-weak" style="left:12.50%;width:37.50%"></i></div><p>Fanalino di coda, questa settimana soffre di più.</p></div>
+<div class="lad-score">−6<span class="dm mono" style="display:none;font-size:.68rem"><span class="down">▼ da −1</span></span></div>
+<div class="lad-delta"><span class="down">▼ da −1</span></div>
+</div></div></div></section><section class="blk" id=dashboard><div class="wrap"><div class="sec-head"><div class="sec-label rev"><span class="num">03</span><span class="eyebrow">Dashboard</span></div><h2 class="rev">I numeri della settimana</h2></div><div class="stack"><div class="card rev"><div class="card-top"><span class="card-title">Evoluzione dello score · W45 → W50</span><span class="card-sub">Clicca una valuta per isolarla</span></div>
+<div class="ccy-toggles" id="tg"><button type="button" data-c="*" aria-pressed="true">Tutte</button><button type="button" data-c="USD" aria-pressed="false"><i style="background:#C8A96A"></i>USD</button><button type="button" data-c="JPY" aria-pressed="false"><i style="background:#E6DCC6"></i>JPY</button><button type="button" data-c="AUD" aria-pressed="false"><i style="background:#5FB3A6"></i>AUD</button><button type="button" data-c="GBP" aria-pressed="false"><i style="background:#B08AD0"></i>GBP</button><button type="button" data-c="EUR" aria-pressed="false"><i style="background:#6F9FD0"></i>EUR</button><button type="button" data-c="CAD" aria-pressed="false"><i style="background:#E0835A"></i>CAD</button><button type="button" data-c="NZD" aria-pressed="false"><i style="background:#A3C27A"></i>NZD</button></div>
+<div class="chart-wrap"><canvas id="trend" role="img" aria-label="Evoluzione dello score"></canvas></div></div><div class="grid-2"><div class="card rev"><div class="card-top"><span class="card-title">Matrice cross-valutaria</span><span class="card-sub">+1 forza · −1 debolezza · riga vs colonna</span></div>
+<div class="matrix-wrap"><table class="matrix"><thead><tr><th></th><th scope="col">USD</th><th scope="col">CAD</th><th scope="col">JPY</th><th scope="col">GBP</th><th scope="col">EUR</th><th scope="col">AUD</th><th scope="col">NZD</th></tr></thead><tbody><tr><th class="rl" scope="row">USD</th><td class="self">·</td><td class="zero">0</td><td class="pos">+1</td><td class="pos">+1</td><td class="pos">+1</td><td class="pos">+1</td><td class="pos">+1</td></tr><tr><th class="rl" scope="row">CAD</th><td class="zero">0</td><td class="self">·</td><td class="pos">+1</td><td class="pos">+1</td><td class="pos">+1</td><td class="pos">+1</td><td class="pos">+1</td></tr><tr><th class="rl" scope="row">JPY</th><td class="neg">−1</td><td class="neg">−1</td><td class="self">·</td><td class="zero">0</td><td class="pos">+1</td><td class="pos">+1</td><td class="pos">+1</td></tr><tr><th class="rl" scope="row">GBP</th><td class="neg">−1</td><td class="neg">−1</td><td class="zero">0</td><td class="self">·</td><td class="pos">+1</td><td class="pos">+1</td><td class="pos">+1</td></tr><tr><th class="rl" scope="row">EUR</th><td class="neg">−1</td><td class="neg">−1</td><td class="neg">−1</td><td class="neg">−1</td><td class="self">·</td><td class="zero">0</td><td class="pos">+1</td></tr><tr><th class="rl" scope="row">AUD</th><td class="neg">−1</td><td class="neg">−1</td><td class="neg">−1</td><td class="neg">−1</td><td class="zero">0</td><td class="self">·</td><td class="pos">+1</td></tr><tr><th class="rl" scope="row">NZD</th><td class="neg">−1</td><td class="neg">−1</td><td class="neg">−1</td><td class="neg">−1</td><td class="neg">−1</td><td class="neg">−1</td><td class="self">·</td></tr></tbody></table></div></div><div class="card rev"><div class="card-top"><span class="card-title">Distribuzione rating</span><span class="card-sub">Valute per fascia</span></div>
+<div class="dist-bar"><i class="bg-strong" style="flex:2"></i><i class="bg-neutral" style="flex:4"></i><i class="bg-weak" style="flex:1"></i></div><div class="dist-list"><div class="dist-item"><span class="chip r-strong" title="Strong">Strong</span><span class="ccys">USD · CAD</span><span class="n">2<span class="mono" style="font-size:.7rem;color:var(--taupe)">/7</span></span></div><div class="dist-item"><span class="chip r-neutral" title="Neutral">Neutral</span><span class="ccys">JPY · GBP · EUR · AUD</span><span class="n">4<span class="mono" style="font-size:.7rem;color:var(--taupe)">/7</span></span></div><div class="dist-item"><span class="chip r-weak" title="Weak">Weak</span><span class="ccys">NZD</span><span class="n">1<span class="mono" style="font-size:.7rem;color:var(--taupe)">/7</span></span></div></div></div></div></div></div></section><section class="blk alt"><div class="wrap"><div class="sec-head"><div class="sec-label rev"><span class="num">04</span><span class="eyebrow">Outlook per valuta</span></div><h2 class="rev">Il perché di ogni movimento</h2><p class="sec-desc rev">Aggiornamento narrativo con focus sulle notizie e sul perché delle mosse di mercato.</p></div><div class="lock rev"><div class="lock-blur" aria-hidden="true"><div class="sk-row" style="--cols:2"><div class="sk-card"><div class="sk h"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:84%"></div><div class="sk" style="width:60%"></div></div><div class="sk-card"><div class="sk h"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:84%"></div><div class="sk" style="width:60%"></div></div><div class="sk-card"><div class="sk h"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:84%"></div><div class="sk" style="width:60%"></div></div><div class="sk-card"><div class="sk h"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:84%"></div><div class="sk" style="width:60%"></div></div></div></div>
+<div class="lock-cta"><div class="lock-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="1.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><h3>Riservato ai membri</h3><p>Il report completo con analisi, outlook e watchlist è disponibile ogni settimana nella community.</p>
+<a class="btn" href="https://gianmarcomarzotto.com/multiverse/">Entra in Trading Multiverse<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div></div></section><section class="blk" id=calendar><div class="wrap"><div class="sec-head"><div class="sec-label rev"><span class="num">05</span><span class="eyebrow">Agenda economica</span></div><h2 class="rev">Agenda 7 dic – 11 dic 2026</h2><p class="sec-desc rev">Settimana di banche centrali: RBA martedì, RBNZ e BOC mercoledì, FED mercoledì sera, SNB giovedì. Focus su USD: FED + CPI combo devastante.</p></div><div class="cal-tools rev"><div class="legend"><span><i class="imp imp-high"></i>Alto impatto</span><span><i class="imp imp-med"></i>Medio impatto</span><span><i class="imp imp-low"></i>Basso / Holiday</span></div><button class="toggle" type="button" id="onlyHigh" aria-pressed="false">Solo alto impatto</button></div><div class="cal rev" id="cal"><div class="cal-head"><div>Agenda</div><div class="ev"><span class="t">Ora CET</span><span class="cc">Valuta</span><span class="name">Evento</span><span class="fp"><span class="f">Forecast</span><span class="p">Prec.</span></span></div></div><div class="cal-day"><div class="cal-date"><div class="w">lunedì</div><div class="d">7 dicembre</div></div><div class="cal-rows"><div class="ev nofp" data-imp="med"><span class="t">10:15</span><span class="cc"><i class="imp imp-med"></i>GBP</span><span class="name">BOE Gov Bailey Speaks</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="high"><span class="t">14:30</span><span class="cc"><i class="imp imp-high"></i>EUR</span><span class="name">ECB President-Designate Hernandez de Cos Speaks</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div></div></div><div class="cal-day"><div class="cal-date"><div class="w">martedì</div><div class="d">8 dicembre</div></div><div class="cal-rows"><div class="ev" data-imp="high"><span class="t">04:30</span><span class="cc"><i class="imp imp-high"></i>AUD</span><span class="name">Cash Rate</span><span class="fp"><span class="f"><small>F</small>4.85%</span><span class="p"><small>P</small>4.85%</span></span></div><div class="ev nofp" data-imp="high"><span class="t">04:30</span><span class="cc"><i class="imp imp-high"></i>AUD</span><span class="name">RBA Rate Statement</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="high"><span class="t">05:30</span><span class="cc"><i class="imp imp-high"></i>AUD</span><span class="name">RBA Press Conference</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="low"><span class="t">All Day</span><span class="cc"><i class="imp imp-low"></i>EUR</span><span class="name">Italian Bank Holiday</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div></div></div><div class="cal-day"><div class="cal-date"><div class="w">mercoledì</div><div class="d">9 dicembre</div></div><div class="cal-rows"><div class="ev" data-imp="high"><span class="t">02:00</span><span class="cc"><i class="imp imp-high"></i>NZD</span><span class="name">Official Cash Rate</span><span class="fp"><span class="f"><small>F</small>3.00%</span><span class="p"><small>P</small>2.75%</span></span></div><div class="ev nofp" data-imp="high"><span class="t">02:00</span><span class="cc"><i class="imp imp-high"></i>NZD</span><span class="name">RBNZ Monetary Policy Statement</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="high"><span class="t">02:00</span><span class="cc"><i class="imp imp-high"></i>NZD</span><span class="name">RBNZ Rate Statement</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="high"><span class="t">03:00</span><span class="cc"><i class="imp imp-high"></i>NZD</span><span class="name">RBNZ Press Conference</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="med"><span class="t">10:10</span><span class="cc"><i class="imp imp-med"></i>EUR</span><span class="name">ECB President Lagarde Speaks</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="high"><span class="t">15:45</span><span class="cc"><i class="imp imp-high"></i>CAD</span><span class="name">BOC Rate Statement</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev" data-imp="high"><span class="t">15:45</span><span class="cc"><i class="imp imp-high"></i>CAD</span><span class="name">Overnight Rate</span><span class="fp"><span class="f"><small>F</small>2.75%</span><span class="p"><small>P</small>2.50%</span></span></div><div class="ev nofp" data-imp="high"><span class="t">16:30</span><span class="cc"><i class="imp imp-high"></i>CAD</span><span class="name">BOC Press Conference</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev key" data-imp="high"><span class="t">20:00</span><span class="cc"><i class="imp imp-high"></i>USD</span><span class="name">Federal Funds Rate<span class="tag">· Chiave</span></span><span class="fp"><span class="f"><small>F</small>4.25%</span><span class="p"><small>P</small>4.00%</span></span></div><div class="ev nofp" data-imp="high"><span class="t">20:00</span><span class="cc"><i class="imp imp-high"></i>USD</span><span class="name">FOMC Economic Projections</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="high"><span class="t">20:00</span><span class="cc"><i class="imp imp-high"></i>USD</span><span class="name">FOMC Statement</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev nofp" data-imp="high"><span class="t">20:30</span><span class="cc"><i class="imp imp-high"></i>USD</span><span class="name">FOMC Press Conference</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div></div></div><div class="cal-day"><div class="cal-date"><div class="w">giovedì</div><div class="d">10 dicembre</div></div><div class="cal-rows"><div class="ev nofp" data-imp="high"><span class="t">09:30</span><span class="cc"><i class="imp imp-high"></i>CHF</span><span class="name">SNB Monetary Policy Assessment</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev" data-imp="high"><span class="t">09:30</span><span class="cc"><i class="imp imp-high"></i>CHF</span><span class="name">SNB Policy Rate</span><span class="fp"><span class="f"><small>F</small>0.00%</span><span class="p"><small>P</small>0.00%</span></span></div><div class="ev nofp" data-imp="high"><span class="t">10:00</span><span class="cc"><i class="imp imp-high"></i>CHF</span><span class="name">SNB Press Conference</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div><div class="ev" data-imp="high"><span class="t">14:30</span><span class="cc"><i class="imp imp-high"></i>USD</span><span class="name">Core CPI m/m</span><span class="fp"><span class="f"><small>F</small>0.2%</span><span class="p"><small>P</small>0.3%</span></span></div><div class="ev" data-imp="high"><span class="t">14:30</span><span class="cc"><i class="imp imp-high"></i>USD</span><span class="name">Core CPI y/y</span><span class="fp"><span class="f"><small>F</small>2.9%</span><span class="p"><small>P</small>2.6%</span></span></div><div class="ev" data-imp="high"><span class="t">14:30</span><span class="cc"><i class="imp imp-high"></i>USD</span><span class="name">CPI m/m</span><span class="fp"><span class="f"><small>F</small>−0.1%</span><span class="p"><small>P</small>0.4%</span></span></div><div class="ev key" data-imp="high"><span class="t">14:30</span><span class="cc"><i class="imp imp-high"></i>USD</span><span class="name">CPI y/y<span class="tag">· Chiave</span></span><span class="fp"><span class="f"><small>F</small>3.7%</span><span class="p"><small>P</small>3.7%</span></span></div></div></div><div class="cal-day"><div class="cal-date"><div class="w">venerdì</div><div class="d">11 dicembre</div></div><div class="cal-rows"><div class="ev" data-imp="high"><span class="t">08:00</span><span class="cc"><i class="imp imp-high"></i>GBP</span><span class="name">GDP m/m</span><span class="fp"><span class="f"><small>F</small>0.1%</span><span class="p"><small>P</small>0.2%</span></span></div><div class="ev nofp" data-imp="med"><span class="t">20:00</span><span class="cc"><i class="imp imp-med"></i>USD</span><span class="name">FOMC Member Waller Speaks</span><span class="fp"><span class="f"><small>F</small>—</span><span class="p"><small>P</small>—</span></span></div></div></div></div></div></section><section class="blk alt"><div class="wrap"><div class="sec-head"><div class="sec-label rev"><span class="num">06</span><span class="eyebrow">Watchlist settimanale</span></div><h2 class="rev">Compiti per casa</h2></div><div class="lock rev"><div class="lock-blur" aria-hidden="true"><div class="sk-row" style="--cols:3"><div class="sk-card"><div class="sk h"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:84%"></div><div class="sk" style="width:60%"></div></div><div class="sk-card"><div class="sk h"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:84%"></div><div class="sk" style="width:60%"></div></div><div class="sk-card"><div class="sk h"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:84%"></div><div class="sk" style="width:60%"></div></div></div></div>
+<div class="lock-cta"><div class="lock-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="1.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><h3>3 coppie in watchlist</h3><p>Il report completo con analisi, outlook e watchlist è disponibile ogni settimana nella community.</p>
+<a class="btn" href="https://gianmarcomarzotto.com/multiverse/">Entra in Trading Multiverse<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div></div></section><section class="blk"><div class="wrap"><div class="final rev">
+<div><h2>Il report completo, ogni <em>settimana</em>.</h2><p>Ogni sabato i membri di Trading Multiverse ricevono il report completo: contesto macro, outlook per ogni valuta, watchlist con le coppie da seguire e la nota del trader. Qui sopra ne vedi un&#x27;anteprima.</p></div>
+<div class="acts"><a class="btn" href="https://gianmarcomarzotto.com/multiverse/">Entra in Trading Multiverse<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn ghost" href="https://gianmarcomarzotto.com/coaching/">Coaching 1:1</a></div>
+</div></div></section></main>
+<footer><div class="wrap">
+<div class="foot-grid">
+<div class="col"><a class="mark" href="https://gianmarcomarzotto.com/" style="font-size:.78rem;color:var(--bone)">GIANMARCO <span style="color:var(--brass)">MARZOTTO</span></a><p class="tagline">Metodo, non promesse.</p></div>
+<div class="col"><a href="https://www.instagram.com/gianmarcomarzotto/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@GianmarcoMarzotto" target="_blank" rel="noopener">YouTube</a><a href="https://t.me/gianmarcomarzotto" target="_blank" rel="noopener">Telegram</a><a href="https://marzottogianmarco.substack.com/" target="_blank" rel="noopener">Newsletter</a></div>
+<div class="col"><a href="https://gianmarcomarzotto.com/">gianmarcomarzotto.com</a><a href="https://gianmarcomarzotto.com/coaching/">Coaching 1:1</a><p>Currency Strength · W50 / 2026</p></div>
+</div>
+<p class="foot-legal">© 2026 EVOFIN GROWTH PARTNERS L.L.C.-FZ · Dubai, UAE. Il trading comporta rischi significativi e può portare alla perdita del capitale investito. I risultati passati non sono indicativi dei risultati futuri. Questo report ha scopo esclusivamente educativo e informativo e non costituisce consulenza finanziaria né sollecitazione all&#x27;investimento.</p>
+</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script>var DATA={"weeks": ["W45", "W46", "W47", "W48", "W49", "W50"], "scores": {"USD": [-2, 6, 6, 5, -1, 5], "JPY": [-2, 2, 4, 5, 4, 1], "AUD": [2, -6, -6, -6, -6, -3], "GBP": [5, 2, 0, -4, -1, 1], "EUR": [-2, 2, 0, 2, -1, -3], "CAD": [5, -2, -4, 0, 6, 5], "NZD": [-6, -4, 0, -2, -1, -6]}, "colors": {"USD": "#C8A96A", "JPY": "#E6DCC6", "AUD": "#5FB3A6", "GBP": "#B08AD0", "EUR": "#6F9FD0", "CAD": "#E0835A", "NZD": "#A3C27A"}, "R": 8};
+(function(){
+  var els=document.querySelectorAll('.rev');
+  if(!('IntersectionObserver' in window)){els.forEach(function(x){x.classList.add('in')});}
+  else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:0.08,rootMargin:'0px 0px -40px 0px'});els.forEach(function(x){io.observe(x)});}
+  var b=document.getElementById('onlyHigh'),cal=document.getElementById('cal');
+  if(b&&cal){b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);cal.classList.toggle('only-high',on);});}
+  var cv=document.getElementById('trend');
+  if(!cv||!window.Chart||!DATA.weeks.length)return;
+  var mono="'JetBrains Mono',monospace";
+  Chart.defaults.font.family=mono;Chart.defaults.font.size=11;Chart.defaults.color='#9C9482';
+  var codes=Object.keys(DATA.scores);
+  function hexA(h,a){var n=parseInt(h.slice(1),16);return 'rgba('+(n>>16)+','+((n>>8)&255)+','+(n&255)+','+a+')';}
+  var chart=new Chart(cv,{type:'line',data:{labels:DATA.weeks,datasets:codes.map(function(c){return{label:c,data:DATA.scores[c],borderColor:DATA.colors[c],backgroundColor:DATA.colors[c],borderWidth:2,pointRadius:3,pointHoverRadius:6,pointBorderWidth:0,cubicInterpolationMode:'monotone'};})},
+    options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
+      plugins:{legend:{display:false},tooltip:{backgroundColor:'#1A1714',borderColor:'#332C23',borderWidth:1,titleColor:'#F1ECE3',bodyColor:'#D2CABC',padding:12,boxPadding:4,usePointStyle:true,
+        itemSort:function(a,b){return b.parsed.y-a.parsed.y},
+        callbacks:{label:function(x){var v=x.parsed.y;return ' '+x.dataset.label+'  '+(v>0?'+':v<0?'\u2212':'')+Math.abs(v);}}}},
+      scales:{x:{grid:{color:'rgba(51,44,35,.55)'},border:{color:'#332C23'}},
+        y:{min:-DATA.R,max:DATA.R,ticks:{stepSize:2,callback:function(v){return v>0?'+'+v:v<0?'\u2212'+Math.abs(v):'0';}},
+          grid:{color:function(c){return c.tick.value===0?'#8C7645':'rgba(51,44,35,.55)';}},border:{display:false}}}}});
+  var tg=document.getElementById('tg'),sel=new Set();
+  function apply(){
+    tg.querySelectorAll('button').forEach(function(x){var c=x.dataset.c;x.setAttribute('aria-pressed',c==='*'?sel.size===0:sel.has(c));});
+    tg.classList.toggle('focusing',sel.size>0);
+    chart.data.datasets.forEach(function(ds){var on=sel.size===0||sel.has(ds.label);ds.borderColor=on?DATA.colors[ds.label]:hexA(DATA.colors[ds.label],.12);ds.backgroundColor=ds.borderColor;ds.borderWidth=sel.has(ds.label)?3:2;ds.order=on?0:1;});
+    chart.update();
+  }
+  tg.addEventListener('click',function(ev){var x=ev.target.closest('button');if(!x)return;var c=x.dataset.c;if(c==='*')sel.clear();else if(sel.has(c))sel.delete(c);else sel.add(c);apply();});
+})();
+</script>
+</body>
+</html>

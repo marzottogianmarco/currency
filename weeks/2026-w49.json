@@ -1,0 +1,540 @@
+{
+  "token": "526918",
+  "week": 49,
+  "year": 2026,
+  "start": "2026-11-30",
+  "end": "2026-12-04",
+  "published": "2026-11-28",
+  "headline": {
+    "it": "CAD in grande spolvero, AUD *collassato*",
+    "en": "CAD in top form, AUD *collapsing*"
+  },
+  "summary": {
+    "it": "Il dollaro canadese conquista la vetta con dati buoni ed economia in forma, contrastando benissimo la forza dell'USD, seguito dallo Yen che rimbalza sui livelli istituzionali in attesa di Ueda. EUR, USD, NZD e GBP restano neutri, mentre l'Aussie è debolissimo dopo essere collassato su se stesso nell'ultimo mese.",
+    "en": "The Canadian dollar takes the top spot on solid data and a healthy economy, holding up very well against USD strength, followed by the Yen, which is bouncing off institutional levels ahead of Ueda. EUR, USD, NZD and GBP stay neutral, while the Aussie is very weak after collapsing over the past month."
+  },
+  "key_dates": {
+    "it": "Ueda lun 30 nov · NFP ven 4 dic",
+    "en": "Ueda Mon Nov 30 · NFP Fri Dec 4"
+  },
+  "macro": {
+    "title": {
+      "it": "Cosa guida il mercato",
+      "en": "What is driving the market"
+    },
+    "intro": {
+      "it": "Il dollaro rallenta l'ascesa reagendo al livello 104.500 del DXY, mentre tra 15 giorni arriveranno sia gli NFP sia il cash rate: super attenzione al dollaro americano. Lunedì le parole di Ueda daranno lo swing allo Yen.",
+      "en": "The dollar is slowing its climb, reacting at the 104.500 level on the DXY, and within 15 days we get both the NFP and the cash rate: close attention on the US dollar. On Monday, Ueda's words will set the swing for the Yen."
+    },
+    "drivers": [
+      {
+        "ccy": "CAD",
+        "title": {
+          "it": "In grande spolvero, dati buoni ed economia in forma",
+          "en": "In top form: solid data and a healthy economy"
+        },
+        "body": {
+          "it": "Il dollaro canadese è in grande spolvero, con dati buoni ed economia in forma, e contrasta benissimo la forza dell'USD. Lunedì alle 14:30 CET esce il GDP m/m (atteso −0.1% dallo 0.0%), venerdì i dati sull'occupazione (Employment Change atteso 20.3K dal −4.7K, disoccupazione 6.7%).",
+          "en": "The Canadian dollar is in top form, with solid data and a healthy economy, and is holding up very well against USD strength. GDP m/m is out Monday at 14:30 CET (expected −0.1% from 0.0%), employment data on Friday (Employment Change expected 20.3K from −4.7K, unemployment 6.7%)."
+        }
+      },
+      {
+        "ccy": "JPY",
+        "title": {
+          "it": "Rimbalza sui livelli istituzionali, in attesa di Ueda",
+          "en": "Bouncing off institutional levels, waiting for Ueda"
+        },
+        "body": {
+          "it": "Lo Yen, in attesa di Ueda, rimbalza comunque sui livelli istituzionali già attenzionati dagli investitori nei mesi scorsi. Lunedì alle 02:05 CET parla il Governatore BOJ: le sue parole vanno ascoltate con attenzione per lo swing.",
+          "en": "Ahead of Ueda, the Yen is still bouncing off institutional levels that investors have been watching in recent months. The BOJ Governor speaks Monday at 02:05 CET: listen carefully, his words will set the swing."
+        }
+      },
+      {
+        "ccy": "USD",
+        "title": {
+          "it": "Rallenta l'ascesa, reagisce al livello 104.500 del DXY",
+          "en": "Climb slowing, reacting at 104.500 on the DXY"
+        },
+        "body": {
+          "it": "Il dollaro rallenta l'ascesa e reagisce al livello 104.500 del DXY. In 15 giorni arriveranno sia gli NFP sia il cash rate, per cui serve super attenzione. Settimana completamente full focus sui Non-Farm Payrolls di venerdì (attesi a 92K dai 165K precedenti), con ISM Manufacturing martedì e ISM Services giovedì.",
+          "en": "The dollar is slowing its climb and reacting at the 104.500 level on the DXY. Both the NFP and the cash rate land within 15 days, so close attention is needed. The week is fully focused on Friday's Non-Farm Payrolls (expected 92K from 165K), with ISM Manufacturing on Tuesday and ISM Services on Thursday."
+        }
+      },
+      {
+        "ccy": "AUD",
+        "title": {
+          "it": "Collassato su se stesso nell'ultimo mese",
+          "en": "Collapsed over the past month"
+        },
+        "body": {
+          "it": "A differenza del Kiwi, che mantiene un po' di forza, l'Aussie durante l'ultimo mese è collassato su se stesso. Martedì alle 09:15 CET parla Bullock e mercoledì alle 01:30 CET esce il GDP q/q (atteso 0.5% dallo 0.4%).",
+          "en": "Unlike the Kiwi, which keeps some strength, the Aussie has collapsed over the past month. Bullock speaks Tuesday at 09:15 CET and GDP q/q is out Wednesday at 01:30 CET (expected 0.5% from 0.4%)."
+        }
+      },
+      {
+        "ccy": "EUR · GBP",
+        "title": {
+          "it": "Poco mossi, in zona neutra senza grandi news",
+          "en": "Little movement, neutral with no major news"
+        },
+        "body": {
+          "it": "Euro e Sterlina non si muovono molto e rimangono in zona neutra, senza nessuna grandissima news correlata. Per l'Euro la settimana è piena di interventi di Lagarde (lunedì, mercoledì e giovedì) e dei dati sull'inflazione: CPI tedesco preliminare lunedì e CPI Flash martedì (atteso 3.8% dal 4.0%).",
+          "en": "The Euro and the Pound are barely moving and remain neutral, with no major related news. For the Euro the week is packed with Lagarde speeches (Monday, Wednesday and Thursday) and inflation data: German preliminary CPI on Monday and CPI Flash on Tuesday (expected 3.8% from 4.0%)."
+        }
+      }
+    ]
+  },
+  "currencies": [
+    {
+      "code": "CAD",
+      "score": 6,
+      "rating": "strong",
+      "name": {
+        "it": "Dollaro canadese",
+        "en": "Canadian Dollar"
+      },
+      "short": {
+        "it": "In grande spolvero, dati buoni ed economia in forma.",
+        "en": "In top form, solid data and a healthy economy."
+      },
+      "outlook": {
+        "it": "Il dollaro canadese è in grande spolvero, con dati buoni ed economia in forma: contrasta benissimo la forza dell'USD. Lunedì alle 14:30 CET GDP m/m (atteso −0.1%, precedente 0.0%), venerdì Employment Change (atteso 20.3K, precedente −4.7K) e Unemployment Rate (6.7%) nella stessa ora degli NFP americani.",
+        "en": "The Canadian dollar is in top form, with solid data and a healthy economy: it is holding up very well against USD strength. GDP m/m Monday at 14:30 CET (expected −0.1%, previous 0.0%), then Friday's Employment Change (expected 20.3K, previous −4.7K) and Unemployment Rate (6.7%), at the same time as the US NFP."
+      },
+      "event": {
+        "it": "Employment Change · ven 4 dic · 14:30 CET",
+        "en": "Employment Change · Fri Dec 4 · 14:30 CET"
+      }
+    },
+    {
+      "code": "JPY",
+      "score": 4,
+      "rating": "ns",
+      "name": {
+        "it": "Yen giapponese",
+        "en": "Japanese Yen"
+      },
+      "short": {
+        "it": "Rimbalza sui livelli istituzionali, attesa Ueda.",
+        "en": "Bouncing off institutional levels, Ueda ahead."
+      },
+      "outlook": {
+        "it": "Lo Yen, in attesa di Ueda, rimbalza sui livelli istituzionali già attenzionati dagli investitori nei mesi scorsi. Lunedì alle 02:05 CET parla il Governatore BOJ: il suo tono sarà decisivo per lo swing della valuta.",
+        "en": "Ahead of Ueda, the Yen is bouncing off institutional levels investors have been watching in recent months. The BOJ Governor speaks Monday at 02:05 CET: his tone will be decisive for the currency's swing."
+      },
+      "event": {
+        "it": "BOJ Gov Ueda Speaks · lun 30 nov · 02:05 CET",
+        "en": "BOJ Gov Ueda Speaks · Mon Nov 30 · 02:05 CET"
+      }
+    },
+    {
+      "code": "USD",
+      "score": -1,
+      "rating": "neutral",
+      "name": {
+        "it": "Dollaro USA",
+        "en": "US Dollar"
+      },
+      "short": {
+        "it": "Rallenta l'ascesa al livello 104.500 del DXY.",
+        "en": "Climb slowing at 104.500 on the DXY."
+      },
+      "outlook": {
+        "it": "Il dollaro rallenta l'ascesa e reagisce al livello 104.500 del DXY. Tra 15 giorni ci saranno sia NFP sia cash rate, per cui serve super attenzione. Settimana full focus sul Non-Farm Employment Change di venerdì (atteso 92K, precedente 165K), con disoccupazione al 4.1% e salari orari 0.3%.",
+        "en": "The dollar is slowing its climb and reacting at the 104.500 level on the DXY. Both the NFP and the cash rate are within 15 days, so close attention is needed. Full focus on Friday's Non-Farm Employment Change (expected 92K, previous 165K), with unemployment at 4.1% and hourly earnings at 0.3%."
+      },
+      "event": {
+        "it": "Non-Farm Payrolls · ven 4 dic · 14:30 CET",
+        "en": "Non-Farm Payrolls · Fri Dec 4 · 14:30 CET"
+      }
+    },
+    {
+      "code": "GBP",
+      "score": -1,
+      "rating": "neutral",
+      "name": {
+        "it": "Sterlina britannica",
+        "en": "British Pound"
+      },
+      "short": {
+        "it": "Poco mossa, nessuna grande news.",
+        "en": "Little movement, no major news."
+      },
+      "outlook": {
+        "it": "La Sterlina non si muove molto e rimane in zona neutra, senza nessuna grandissima news correlata. Nessun evento britannico in calendario questa settimana: la valuta seguirà le mosse di USD ed EUR.",
+        "en": "The Pound is barely moving and stays neutral, with no major related news. No UK events on the calendar this week: the currency will follow USD and EUR."
+      },
+      "event": null
+    },
+    {
+      "code": "EUR",
+      "score": -1,
+      "rating": "neutral",
+      "name": {
+        "it": "Euro",
+        "en": "Euro"
+      },
+      "short": {
+        "it": "Poco mosso, in zona neutra.",
+        "en": "Little movement, neutral."
+      },
+      "outlook": {
+        "it": "L'Euro non si muove molto e rimane in zona neutra, senza nessuna grandissima news correlata. Calendario fatto di inflazione (CPI tedesco preliminare lunedì atteso −0.3%; CPI Flash martedì alle 11:00 CET atteso 3.8% dal 4.0%, Core 2.6%) e molti interventi di Lagarde.",
+        "en": "The Euro is barely moving and stays neutral, with no major related news. The calendar is all about inflation (German preliminary CPI Monday, expected −0.3%; CPI Flash Tuesday at 11:00 CET, expected 3.8% from 4.0%, Core 2.6%) plus several Lagarde speeches."
+      },
+      "event": {
+        "it": "CPI Flash Estimate · mar 1 dic · 11:00 CET",
+        "en": "CPI Flash Estimate · Tue Dec 1 · 11:00 CET"
+      }
+    },
+    {
+      "code": "NZD",
+      "score": -1,
+      "rating": "neutral",
+      "name": {
+        "it": "Dollaro neozelandese",
+        "en": "New Zealand Dollar"
+      },
+      "short": {
+        "it": "Mantiene un po' di forza, a differenza dell'AUD.",
+        "en": "Keeps some strength, unlike AUD."
+      },
+      "outlook": {
+        "it": "Il Kiwi mantiene un po' di forza, a differenza dell'Aussie. Nessun evento neozelandese in calendario, quindi la valuta seguirà soprattutto il sentiment generale e la reazione al dollaro.",
+        "en": "The Kiwi keeps some strength, unlike the Aussie. No New Zealand events on the calendar, so the currency will mostly follow overall sentiment and the dollar's reaction."
+      },
+      "event": null
+    },
+    {
+      "code": "AUD",
+      "score": -6,
+      "rating": "weak",
+      "name": {
+        "it": "Dollaro australiano",
+        "en": "Australian Dollar"
+      },
+      "short": {
+        "it": "Collassato su se stesso nell'ultimo mese.",
+        "en": "Collapsed over the past month."
+      },
+      "outlook": {
+        "it": "L'Aussie durante l'ultimo mese è collassato su se stesso. Martedì alle 09:15 CET parla Bullock e mercoledì alle 01:30 CET esce il GDP q/q (atteso 0.5% dallo 0.4%): è l'occasione principale per un eventuale recupero.",
+        "en": "The Aussie has collapsed over the past month. Bullock speaks Tuesday at 09:15 CET and GDP q/q is out Wednesday at 01:30 CET (expected 0.5% from 0.4%): the main opportunity for a possible recovery."
+      },
+      "event": {
+        "it": "GDP q/q · mer 2 dic · 01:30 CET",
+        "en": "GDP q/q · Wed Dec 2 · 01:30 CET"
+      }
+    }
+  ],
+  "history": {
+    "weeks": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "scores": {
+      "USD": [
+        -5,
+        -2,
+        6,
+        6,
+        5,
+        -1
+      ],
+      "JPY": [
+        6,
+        -2,
+        2,
+        4,
+        5,
+        4
+      ],
+      "AUD": [
+        2,
+        2,
+        -6,
+        -6,
+        -6,
+        -6
+      ],
+      "GBP": [
+        -2,
+        5,
+        2,
+        0,
+        -4,
+        -1
+      ],
+      "EUR": [
+        -5,
+        -2,
+        2,
+        0,
+        2,
+        -1
+      ],
+      "CAD": [
+        2,
+        5,
+        -2,
+        -4,
+        0,
+        6
+      ],
+      "NZD": [
+        2,
+        -6,
+        -4,
+        0,
+        -2,
+        -1
+      ]
+    }
+  },
+  "calendar": {
+    "intro": {
+      "it": "Settimana full focus sugli NFP di venerdì, con le parole di Ueda lunedì per la BOJ, l'inflazione europea martedì e il GDP australiano mercoledì.",
+      "en": "A week fully focused on Friday's NFP, with Ueda speaking for the BOJ on Monday, European inflation on Tuesday and Australian GDP on Wednesday."
+    },
+    "events": [
+      {
+        "date": "2026-11-30",
+        "time": "02:05",
+        "ccy": "JPY",
+        "impact": "high",
+        "event": "BOJ Gov Ueda Speaks",
+        "key": true
+      },
+      {
+        "date": "2026-11-30",
+        "time": "All Day",
+        "ccy": "EUR",
+        "impact": "med",
+        "event": "German Prelim CPI m/m",
+        "forecast": "−0.3%",
+        "previous": "−0.2%"
+      },
+      {
+        "date": "2026-11-30",
+        "time": "14:30",
+        "ccy": "CAD",
+        "impact": "high",
+        "event": "GDP m/m",
+        "forecast": "−0.1%",
+        "previous": "0.0%"
+      },
+      {
+        "date": "2026-11-30",
+        "time": "15:30",
+        "ccy": "EUR",
+        "impact": "med",
+        "event": "ECB President Lagarde Speaks"
+      },
+      {
+        "date": "2026-11-30",
+        "time": "17:30",
+        "ccy": "EUR",
+        "impact": "med",
+        "event": "ECB President Lagarde Speaks"
+      },
+      {
+        "date": "2026-12-01",
+        "time": "09:15",
+        "ccy": "AUD",
+        "impact": "high",
+        "event": "RBA Gov Bullock Speaks"
+      },
+      {
+        "date": "2026-12-01",
+        "time": "11:00",
+        "ccy": "EUR",
+        "impact": "med",
+        "event": "Core CPI Flash Estimate y/y",
+        "forecast": "2.6%",
+        "previous": "2.6%"
+      },
+      {
+        "date": "2026-12-01",
+        "time": "11:00",
+        "ccy": "EUR",
+        "impact": "med",
+        "event": "CPI Flash Estimate y/y",
+        "forecast": "3.8%",
+        "previous": "4.0%"
+      },
+      {
+        "date": "2026-12-01",
+        "time": "16:00",
+        "ccy": "USD",
+        "impact": "med",
+        "event": "ISM Manufacturing PMI",
+        "forecast": "55.2",
+        "previous": "55.5"
+      },
+      {
+        "date": "2026-12-01",
+        "time": "16:00",
+        "ccy": "USD",
+        "impact": "med",
+        "event": "JOLTS Job Openings",
+        "forecast": "7.49M",
+        "previous": "7.52M"
+      },
+      {
+        "date": "2026-12-02",
+        "time": "01:30",
+        "ccy": "AUD",
+        "impact": "high",
+        "event": "GDP q/q",
+        "forecast": "0.5%",
+        "previous": "0.4%",
+        "key": true
+      },
+      {
+        "date": "2026-12-02",
+        "time": "08:30",
+        "ccy": "CHF",
+        "impact": "high",
+        "event": "CPI m/m",
+        "forecast": "−0.3%",
+        "previous": "0.2%"
+      },
+      {
+        "date": "2026-12-02",
+        "time": "09:40",
+        "ccy": "EUR",
+        "impact": "med",
+        "event": "ECB President Lagarde Speaks"
+      },
+      {
+        "date": "2026-12-03",
+        "time": "10:00",
+        "ccy": "EUR",
+        "impact": "med",
+        "event": "ECB President Lagarde Speaks"
+      },
+      {
+        "date": "2026-12-03",
+        "time": "16:00",
+        "ccy": "USD",
+        "impact": "med",
+        "event": "ISM Services PMI",
+        "forecast": "54.6",
+        "previous": "54.5"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "ccy": "CAD",
+        "impact": "high",
+        "event": "Employment Change",
+        "forecast": "20.3K",
+        "previous": "−4.7K"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "ccy": "CAD",
+        "impact": "high",
+        "event": "Unemployment Rate",
+        "forecast": "6.7%",
+        "previous": "6.7%"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "ccy": "USD",
+        "impact": "high",
+        "event": "Average Hourly Earnings m/m",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "ccy": "USD",
+        "impact": "high",
+        "event": "Non-Farm Employment Change",
+        "forecast": "92K",
+        "previous": "165K",
+        "key": true
+      },
+      {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "ccy": "USD",
+        "impact": "high",
+        "event": "Unemployment Rate",
+        "forecast": "4.1%",
+        "previous": "4.1%"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "16:00",
+        "ccy": "USD",
+        "impact": "med",
+        "event": "Prelim UoM Consumer Sentiment",
+        "forecast": "53.1",
+        "previous": "51.5"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "16:00",
+        "ccy": "USD",
+        "impact": "med",
+        "event": "Prelim UoM Inflation Expectations",
+        "previous": "3.7%"
+      }
+    ]
+  },
+  "watchlist": {
+    "intro": {
+      "it": "La settimana prossima sarà completamente full focus sugli NFP, oltre alle parole di Ueda lunedì per la BOJ, da ascoltare con attenzione per lo swing. Le tre coppie in watchlist mettono il dollaro contro JPY, EUR e CAD.",
+      "en": "Next week is fully focused on the NFP, plus Ueda speaking for the BOJ on Monday, to be followed closely for the swing. The three pairs on the watchlist put the dollar against JPY, EUR and CAD."
+    },
+    "pairs": [
+      {
+        "pair": "USDJPY",
+        "reason": {
+          "it": "USD neutro vs JPY che rimbalza",
+          "en": "Neutral USD vs a rebounding JPY"
+        },
+        "focus": {
+          "it": "Ueda lunedì (02:05) + NFP venerdì: doppio catalyst sul cross",
+          "en": "Ueda Monday (02:05) + NFP Friday: a double catalyst on the cross"
+        }
+      },
+      {
+        "pair": "EURUSD",
+        "reason": {
+          "it": "EUR neutro vs USD neutro",
+          "en": "Neutral EUR vs neutral USD"
+        },
+        "focus": {
+          "it": "CPI Flash EUR martedì + NFP venerdì, il cross più liquido",
+          "en": "EUR CPI Flash Tuesday + NFP Friday, the most liquid cross"
+        }
+      },
+      {
+        "pair": "USDCAD",
+        "reason": {
+          "it": "USD neutro vs CAD forte",
+          "en": "Neutral USD vs strong CAD"
+        },
+        "focus": {
+          "it": "NFP USA e lavoro canadese nello stesso orario, venerdì 14:30",
+          "en": "US NFP and Canadian jobs at the same time, Friday 14:30"
+        }
+      }
+    ],
+    "note": {
+      "it": "La settimana prossima sarà completamente full focus sugli NFP di venerdì 4 dicembre alle 14:30 CET (atteso 92K dai 165K precedenti, disoccupazione 4.1%), oltre alle parole di Ueda lunedì alle 02:05 CET per la BOJ, che dovremo ascoltare con attenzione per lo swing. Le tre coppie in watchlist ruotano attorno al dollaro: USDJPY riunisce Ueda e NFP, EURUSD aggiunge il CPI Flash europeo di martedì, USDCAD mette a confronto i due mercati del lavoro nord-americani, che escono nello stesso orario venerdì. Il livello 104.500 del DXY resta il riferimento tecnico da tenere d'occhio, con il cash rate in arrivo tra 15 giorni.",
+      "en": "Next week is fully focused on the NFP on Friday, December 4 at 14:30 CET (expected 92K from 165K, unemployment 4.1%), plus Ueda speaking for the BOJ on Monday at 02:05 CET, which we need to follow closely for the swing. The three watchlist pairs revolve around the dollar: USDJPY combines Ueda and the NFP, EURUSD adds Tuesday's European CPI Flash, and USDCAD pits the two North American labour markets against each other, released at the same time on Friday. The 104.500 level on the DXY remains the technical reference to watch, with the cash rate due in 15 days."
+    }
+  },
+  "images": []
+}

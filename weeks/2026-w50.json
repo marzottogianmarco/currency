@@ -1,0 +1,225 @@
+{
+  "token": "069edb",
+  "week": 50,
+  "year": 2026,
+  "start": "2026-12-07",
+  "end": "2026-12-11",
+  "published": "2026-12-05",
+  "headline": {
+    "it": "USD e CAD al top, NZD *fanalino di coda*",
+    "en": "USD and CAD on top, NZD *bringing up the rear*"
+  },
+  "summary": {
+    "it": "Questa settimana troviamo al top USD e CAD, seguiti da JPY e GBP. Più deboli AUD ed EUR, con NZD fanalino di coda. Settimana prossima focus sul dollaro anche se ci saranno altri cash rates: FED + CPI, combo devastante.",
+    "en": "This week USD and CAD are on top, followed by JPY and GBP. AUD and EUR are weaker, with NZD bringing up the rear. Next week the focus is on the dollar, even though other central banks also set rates: Fed + CPI, a devastating combo."
+  },
+  "key_dates": {
+    "it": "FED mer 9 dic · CPI USA gio 10 dic",
+    "en": "Fed Wed Dec 9 · US CPI Thu Dec 10"
+  },
+  "macro": {
+    "title": {"it": "Cosa guida il mercato", "en": "What is driving the market"},
+    "intro": {
+      "it": "Settimana prossima focus su USD anche se ci saranno altri cash rates: RBA martedì, RBNZ e BOC mercoledì, SNB giovedì. FED + CPI combo devastante.",
+      "en": "Next week the focus is on USD, even with other cash rates on the calendar: RBA on Tuesday, RBNZ and BOC on Wednesday, SNB on Thursday. Fed + CPI, a devastating combo."
+    },
+    "drivers": [
+      {
+        "ccy": "USD",
+        "title": {"it": "In forma anche con NFP in rallentamento", "en": "In shape even with the NFP slowing"},
+        "body": {
+          "it": "USD si mantiene in forma anche con NFP in rallentamento. Ciò che farà la differenza sarà il cash rate di settimana prossima: mercoledì alle 20:00 CET il Federal Funds Rate (atteso 4.25% dal 4.00%), giovedì alle 14:30 CET il CPI.",
+          "en": "USD stays in shape even with the NFP slowing. What will make the difference is next week's cash rate: the Federal Funds Rate on Wednesday at 20:00 CET (expected 4.25% from 4.00%), then CPI on Thursday at 14:30 CET."
+        }
+      },
+      {
+        "ccy": "CAD",
+        "title": {"it": "Dati interni buoni e stabilità verso fine anno", "en": "Solid domestic data and stability into year-end"},
+        "body": {
+          "it": "CAD con dati interni buoni si avvicina a fine anno con un buon grado di stabilità. In caso di debolezza USD sarà la prediletta per lo swing. Mercoledì alle 15:45 CET la BOC (Overnight Rate atteso 2.75% dal 2.50%).",
+          "en": "With solid domestic data, CAD approaches year-end with a good degree of stability. If USD weakens, it will be the favourite for the swing. The BOC decides on Wednesday at 15:45 CET (Overnight Rate expected 2.75% from 2.50%)."
+        }
+      },
+      {
+        "ccy": "JPY",
+        "title": {"it": "Nessuna novità, tutto ancora fermo", "en": "Nothing new, everything still on hold"},
+        "body": {
+          "it": "JPY nessuna novità, tutto ancora fermo. Vedremo se la BOJ interverrà post cash rate americano per dare un po' di indirizzo alla politica monetaria del 2027.",
+          "en": "Nothing new on JPY, everything is still on hold. We will see whether the BOJ steps in after the US cash rate to give some direction to its 2027 monetary policy."
+        }
+      },
+      {
+        "ccy": "EUR · GBP",
+        "title": {"it": "EUR accusa il colpo, GBP tiene il ritmo", "en": "EUR takes the hit, GBP keeps the pace"},
+        "body": {
+          "it": "EUR continua ad accusare leggermente il colpo e si indebolisce ulteriormente, a differenza di GBP che invece mantiene un buon ritmo e non perisce. Per la Sterlina lunedì parla Bailey e venerdì esce il GDP m/m; per l'Euro Lagarde mercoledì.",
+          "en": "EUR keeps taking a slight hit and weakens further, unlike GBP, which keeps a good pace and holds up. For the Pound, Bailey speaks on Monday and GDP m/m is out on Friday; for the Euro, Lagarde speaks on Wednesday."
+        }
+      },
+      {
+        "ccy": "AUD · NZD",
+        "title": {"it": "Stessi livelli, NZD soffre di più", "en": "Same levels, NZD suffering more"},
+        "body": {
+          "it": "AUD e NZD continuano a viaggiare sugli stessi livelli, con NZD che questa settimana soffre di più. Beta currencies, ricordiamoci. Martedì alle 04:30 CET il Cash Rate RBA (atteso 4.85%), mercoledì alle 02:00 CET l'Official Cash Rate RBNZ (atteso 3.00% dal 2.75%).",
+          "en": "AUD and NZD keep trading at the same levels, with NZD suffering more this week. Beta currencies, let's remember. The RBA Cash Rate is on Tuesday at 04:30 CET (expected 4.85%), the RBNZ Official Cash Rate on Wednesday at 02:00 CET (expected 3.00% from 2.75%)."
+        }
+      }
+    ]
+  },
+  "currencies": [
+    {
+      "code": "USD", "score": 5, "rating": "strong",
+      "name": {"it": "Dollaro USA", "en": "US Dollar"},
+      "short": {"it": "In forma anche con NFP in rallentamento.", "en": "In shape even with the NFP slowing."},
+      "outlook": {
+        "it": "USD si mantiene in forma anche con NFP in rallentamento. Ciò che farà la differenza sarà il cash rate: mercoledì alle 20:00 CET il Federal Funds Rate (atteso 4.25%, precedente 4.00%) con FOMC Statement e proiezioni economiche, conferenza stampa alle 20:30. Giovedì alle 14:30 CET il CPI (y/y atteso 3.7%, Core y/y 2.9% dal 2.6%). FED + CPI combo devastante.",
+        "en": "USD stays in shape even with the NFP slowing. The cash rate is what will make the difference: the Federal Funds Rate on Wednesday at 20:00 CET (expected 4.25%, previous 4.00%) with the FOMC Statement and economic projections, press conference at 20:30. CPI follows on Thursday at 14:30 CET (y/y expected 3.7%, Core y/y 2.9% from 2.6%). Fed + CPI, a devastating combo."
+      },
+      "event": {"it": "Federal Funds Rate · mer 9 dic · 20:00 CET", "en": "Federal Funds Rate · Wed Dec 9 · 20:00 CET"}
+    },
+    {
+      "code": "CAD", "score": 5, "rating": "strong",
+      "name": {"it": "Dollaro canadese", "en": "Canadian Dollar"},
+      "short": {"it": "Dati interni buoni, buon grado di stabilità.", "en": "Solid domestic data, good stability."},
+      "outlook": {
+        "it": "CAD con dati interni buoni si avvicina a fine anno con un buon grado di stabilità. In caso di debolezza USD sarà la prediletta per lo swing. Mercoledì alle 15:45 CET la BOC: Overnight Rate atteso 2.75% dal 2.50%, conferenza stampa alle 16:30.",
+        "en": "With solid domestic data, CAD approaches year-end with a good degree of stability. If USD weakens, it will be the favourite for the swing. The BOC decides on Wednesday at 15:45 CET: Overnight Rate expected 2.75% from 2.50%, press conference at 16:30."
+      },
+      "event": {"it": "BOC Overnight Rate · mer 9 dic · 15:45 CET", "en": "BOC Overnight Rate · Wed Dec 9 · 15:45 CET"}
+    },
+    {
+      "code": "JPY", "score": 1, "rating": "neutral",
+      "name": {"it": "Yen giapponese", "en": "Japanese Yen"},
+      "short": {"it": "Nessuna novità, tutto ancora fermo.", "en": "Nothing new, everything still on hold."},
+      "outlook": {
+        "it": "JPY nessuna novità, tutto ancora fermo. Vedremo se la BOJ interverrà post cash rate americano per dare un po' di indirizzo alla politica monetaria del 2027. Nessun evento giapponese ad alto impatto in calendario questa settimana.",
+        "en": "Nothing new on JPY, everything is still on hold. We will see whether the BOJ steps in after the US cash rate to give some direction to its 2027 monetary policy. No high-impact Japanese events on the calendar this week."
+      },
+      "event": null
+    },
+    {
+      "code": "GBP", "score": 1, "rating": "neutral",
+      "name": {"it": "Sterlina britannica", "en": "British Pound"},
+      "short": {"it": "Mantiene un buon ritmo e non perisce.", "en": "Keeps a good pace and holds up."},
+      "outlook": {
+        "it": "GBP mantiene un buon ritmo e non perisce, a differenza dell'EUR. Lunedì alle 10:15 CET parla il Governatore BOE Bailey, venerdì alle 08:00 CET esce il GDP m/m (atteso 0.1% dallo 0.2%).",
+        "en": "GBP keeps a good pace and holds up, unlike EUR. BOE Governor Bailey speaks on Monday at 10:15 CET, and GDP m/m is out on Friday at 08:00 CET (expected 0.1% from 0.2%)."
+      },
+      "event": {"it": "GDP m/m · ven 11 dic · 08:00 CET", "en": "GDP m/m · Fri Dec 11 · 08:00 CET"}
+    },
+    {
+      "code": "EUR", "score": -3, "rating": "neutral",
+      "name": {"it": "Euro", "en": "Euro"},
+      "short": {"it": "Accusa leggermente il colpo e si indebolisce.", "en": "Taking a slight hit and weakening."},
+      "outlook": {
+        "it": "EUR continua ad accusare leggermente il colpo e si indebolisce ulteriormente. In calendario lunedì alle 14:30 CET il Presidente designato BCE Hernández de Cos e mercoledì alle 10:10 CET Lagarde; martedì festività bancaria in Italia.",
+        "en": "EUR keeps taking a slight hit and weakens further. On the calendar: ECB President-designate Hernández de Cos on Monday at 14:30 CET and Lagarde on Wednesday at 10:10 CET; Tuesday is a bank holiday in Italy."
+      },
+      "event": null
+    },
+    {
+      "code": "AUD", "score": -3, "rating": "neutral",
+      "name": {"it": "Dollaro australiano", "en": "Australian Dollar"},
+      "short": {"it": "Sugli stessi livelli dell'NZD. Beta currency.", "en": "Same levels as NZD. A beta currency."},
+      "outlook": {
+        "it": "AUD e NZD continuano a viaggiare sugli stessi livelli. Beta currencies, ricordiamoci. Martedì alle 04:30 CET il Cash Rate RBA (atteso 4.85%, precedente 4.85%) con il Rate Statement, conferenza stampa alle 05:30.",
+        "en": "AUD and NZD keep trading at the same levels. Beta currencies, let's remember. The RBA Cash Rate is on Tuesday at 04:30 CET (expected 4.85%, previous 4.85%) with the Rate Statement, press conference at 05:30."
+      },
+      "event": {"it": "RBA Cash Rate · mar 8 dic · 04:30 CET", "en": "RBA Cash Rate · Tue Dec 8 · 04:30 CET"}
+    },
+    {
+      "code": "NZD", "score": -6, "rating": "weak",
+      "name": {"it": "Dollaro neozelandese", "en": "New Zealand Dollar"},
+      "short": {"it": "Fanalino di coda, questa settimana soffre di più.", "en": "Bringing up the rear, suffering more this week."},
+      "outlook": {
+        "it": "NZD viaggia sugli stessi livelli dell'AUD ma questa settimana soffre di più ed è il fanalino di coda. Beta currencies, ricordiamoci. Mercoledì alle 02:00 CET l'Official Cash Rate RBNZ (atteso 3.00%, precedente 2.75%) con Monetary Policy Statement, conferenza stampa alle 03:00.",
+        "en": "NZD trades at the same levels as AUD but suffers more this week and brings up the rear. Beta currencies, let's remember. The RBNZ Official Cash Rate is on Wednesday at 02:00 CET (expected 3.00%, previous 2.75%) with the Monetary Policy Statement, press conference at 03:00."
+      },
+      "event": {"it": "RBNZ Official Cash Rate · mer 9 dic · 02:00 CET", "en": "RBNZ Official Cash Rate · Wed Dec 9 · 02:00 CET"}
+    }
+  ],
+  "matrix": {
+    "EUR": {"USD": -1, "GBP": -1, "CAD": -1, "JPY": -1, "AUD": 0, "NZD": 1},
+    "USD": {"EUR": 1, "GBP": 1, "CAD": 0, "JPY": 1, "AUD": 1, "NZD": 1},
+    "GBP": {"EUR": 1, "USD": -1, "CAD": -1, "JPY": 0, "AUD": 1, "NZD": 1},
+    "CAD": {"EUR": 1, "USD": 0, "GBP": 1, "JPY": 1, "AUD": 1, "NZD": 1},
+    "JPY": {"EUR": 1, "USD": -1, "GBP": 0, "CAD": -1, "AUD": 1, "NZD": 1},
+    "AUD": {"EUR": 0, "USD": -1, "GBP": -1, "CAD": -1, "JPY": -1, "NZD": 1},
+    "NZD": {"EUR": -1, "USD": -1, "GBP": -1, "CAD": -1, "JPY": -1, "AUD": -1}
+  },
+  "history": {
+    "weeks": [45, 46, 47, 48, 49, 50],
+    "scores": {
+      "USD": [-2, 6, 6, 5, -1, 5],
+      "JPY": [-2, 2, 4, 5, 4, 1],
+      "AUD": [2, -6, -6, -6, -6, -3],
+      "GBP": [5, 2, 0, -4, -1, 1],
+      "EUR": [-2, 2, 0, 2, -1, -3],
+      "CAD": [5, -2, -4, 0, 6, 5],
+      "NZD": [-6, -4, 0, -2, -1, -6]
+    }
+  },
+  "calendar": {
+    "intro": {
+      "it": "Settimana di banche centrali: RBA martedì, RBNZ e BOC mercoledì, FED mercoledì sera, SNB giovedì. Focus su USD: FED + CPI combo devastante.",
+      "en": "A central bank week: RBA on Tuesday, RBNZ and BOC on Wednesday, the Fed on Wednesday evening, SNB on Thursday. Focus on USD: Fed + CPI, a devastating combo."
+    },
+    "events": [
+      {"date": "2026-12-07", "time": "10:15", "ccy": "GBP", "impact": "med", "event": "BOE Gov Bailey Speaks"},
+      {"date": "2026-12-07", "time": "14:30", "ccy": "EUR", "impact": "high", "event": "ECB President-Designate Hernandez de Cos Speaks"},
+      {"date": "2026-12-08", "time": "04:30", "ccy": "AUD", "impact": "high", "event": "Cash Rate", "forecast": "4.85%", "previous": "4.85%"},
+      {"date": "2026-12-08", "time": "04:30", "ccy": "AUD", "impact": "high", "event": "RBA Rate Statement"},
+      {"date": "2026-12-08", "time": "05:30", "ccy": "AUD", "impact": "high", "event": "RBA Press Conference"},
+      {"date": "2026-12-08", "time": "All Day", "ccy": "EUR", "impact": "low", "event": "Italian Bank Holiday"},
+      {"date": "2026-12-09", "time": "02:00", "ccy": "NZD", "impact": "high", "event": "Official Cash Rate", "forecast": "3.00%", "previous": "2.75%"},
+      {"date": "2026-12-09", "time": "02:00", "ccy": "NZD", "impact": "high", "event": "RBNZ Monetary Policy Statement"},
+      {"date": "2026-12-09", "time": "02:00", "ccy": "NZD", "impact": "high", "event": "RBNZ Rate Statement"},
+      {"date": "2026-12-09", "time": "03:00", "ccy": "NZD", "impact": "high", "event": "RBNZ Press Conference"},
+      {"date": "2026-12-09", "time": "10:10", "ccy": "EUR", "impact": "med", "event": "ECB President Lagarde Speaks"},
+      {"date": "2026-12-09", "time": "15:45", "ccy": "CAD", "impact": "high", "event": "BOC Rate Statement"},
+      {"date": "2026-12-09", "time": "15:45", "ccy": "CAD", "impact": "high", "event": "Overnight Rate", "forecast": "2.75%", "previous": "2.50%"},
+      {"date": "2026-12-09", "time": "16:30", "ccy": "CAD", "impact": "high", "event": "BOC Press Conference"},
+      {"date": "2026-12-09", "time": "20:00", "ccy": "USD", "impact": "high", "event": "Federal Funds Rate", "forecast": "4.25%", "previous": "4.00%", "key": true},
+      {"date": "2026-12-09", "time": "20:00", "ccy": "USD", "impact": "high", "event": "FOMC Economic Projections"},
+      {"date": "2026-12-09", "time": "20:00", "ccy": "USD", "impact": "high", "event": "FOMC Statement"},
+      {"date": "2026-12-09", "time": "20:30", "ccy": "USD", "impact": "high", "event": "FOMC Press Conference"},
+      {"date": "2026-12-10", "time": "09:30", "ccy": "CHF", "impact": "high", "event": "SNB Monetary Policy Assessment"},
+      {"date": "2026-12-10", "time": "09:30", "ccy": "CHF", "impact": "high", "event": "SNB Policy Rate", "forecast": "0.00%", "previous": "0.00%"},
+      {"date": "2026-12-10", "time": "10:00", "ccy": "CHF", "impact": "high", "event": "SNB Press Conference"},
+      {"date": "2026-12-10", "time": "14:30", "ccy": "USD", "impact": "high", "event": "Core CPI m/m", "forecast": "0.2%", "previous": "0.3%"},
+      {"date": "2026-12-10", "time": "14:30", "ccy": "USD", "impact": "high", "event": "Core CPI y/y", "forecast": "2.9%", "previous": "2.6%"},
+      {"date": "2026-12-10", "time": "14:30", "ccy": "USD", "impact": "high", "event": "CPI m/m", "forecast": "−0.1%", "previous": "0.4%"},
+      {"date": "2026-12-10", "time": "14:30", "ccy": "USD", "impact": "high", "event": "CPI y/y", "forecast": "3.7%", "previous": "3.7%", "key": true},
+      {"date": "2026-12-11", "time": "08:00", "ccy": "GBP", "impact": "high", "event": "GDP m/m", "forecast": "0.1%", "previous": "0.2%"},
+      {"date": "2026-12-11", "time": "20:00", "ccy": "USD", "impact": "med", "event": "FOMC Member Waller Speaks"}
+    ]
+  },
+  "watchlist": {
+    "intro": {
+      "it": "Settimana prossima ragazzi focus su USD, anche se ci saranno altri cash rates. FED + CPI combo devastante.",
+      "en": "Next week, guys, the focus is on USD, even though other cash rates are coming too. Fed + CPI, a devastating combo."
+    },
+    "pairs": [
+      {
+        "pair": "EURUSD",
+        "reason": {"it": "EUR che si indebolisce vs USD in forma", "en": "A weakening EUR vs a USD in shape"},
+        "focus": {"it": "FED mercoledì 20:00 + CPI giovedì 14:30", "en": "Fed Wednesday 20:00 + CPI Thursday 14:30"}
+      },
+      {
+        "pair": "USDCAD",
+        "reason": {"it": "USD forte vs CAD forte: la prediletta se l'USD cede", "en": "Strong USD vs strong CAD: the favourite if USD gives way"},
+        "focus": {"it": "BOC alle 15:45 e FED alle 20:00, entrambe mercoledì", "en": "BOC at 15:45 and the Fed at 20:00, both on Wednesday"}
+      },
+      {
+        "pair": "USDJPY",
+        "reason": {"it": "USD in forma vs JPY ancora fermo", "en": "A USD in shape vs a JPY still on hold"},
+        "focus": {"it": "FED + CPI, poi la BOJ post cash rate americano", "en": "Fed + CPI, then the BOJ after the US cash rate"}
+      }
+    ],
+    "note": {
+      "it": "Settimana prossima focus su USD anche se ci saranno altri cash rates: RBA martedì, RBNZ e BOC mercoledì, SNB giovedì. La FED mercoledì alle 20:00 CET e il CPI giovedì alle 14:30 CET sono la combo devastante della settimana. Le tre coppie in watchlist ruotano tutte attorno al dollaro: EURUSD, USDCAD e USDJPY. In caso di debolezza USD, il CAD resta il prediletto per lo swing.",
+      "en": "Next week the focus is on USD, even with other cash rates on the calendar: RBA on Tuesday, RBNZ and BOC on Wednesday, SNB on Thursday. The Fed on Wednesday at 20:00 CET and CPI on Thursday at 14:30 CET are the week's devastating combo. All three watchlist pairs revolve around the dollar: EURUSD, USDCAD and USDJPY. If USD weakens, CAD remains the favourite for the swing."
+    }
+  },
+  "images": []
+}

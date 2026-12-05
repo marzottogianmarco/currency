@@ -1,0 +1,56 @@
+name: Publish currency report
+
+on:
+  push:
+    branches: [main]
+    paths: ["weeks/*.json", "tools/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and lay out the site
+        id: build
+        run: python3 tools/publish.py
+      - name: Commit built pages
+        run: |
+          git config user.name "currency-report-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; else
+            git commit -m "Publish ${{ steps.build.outputs.slug }} [skip ci]"
+            git push
+          fi
+      - name: Post to Discord (first publish of the week only; corrections don't re-post)
+        if: ${{ steps.build.outputs.first == 'true' }}
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SLUG: ${{ steps.build.outputs.slug }}
+        run: |
+          [ -z "$DISCORD_WEBHOOK_URL" ] && { echo "no webhook secret, skipping"; exit 0; }
+          sleep 60   # let GitHub Pages deploy
+          python3 - <<'EOF'
+          import glob, json, os, urllib.request
+          D = json.load(open(sorted(glob.glob("weeks/*.json"))[-1], encoding="utf-8"))
+          base = os.environ.get("SITE_BASE", "https://gianmarcomarzotto.com/currency")
+          slug = os.environ["SLUG"]
+          head = D["headline"]["it"].replace("*", "")
+          msg = (f"**Currency Strength · Settimana {D['week']} / {D['year']}**\n{head}\n\n"
+                 f"🇮🇹 {base}/{slug}/\n🇬🇧 {base}/{slug}/en/")
+          req = urllib.request.Request(os.environ["DISCORD_WEBHOOK_URL"], data=json.dumps({"content": msg}).encode(),
+                                       headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
+          urllib.request.urlopen(req, timeout=30)
+          print("posted")
+          EOF
