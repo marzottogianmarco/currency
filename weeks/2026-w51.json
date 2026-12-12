@@ -1,0 +1,234 @@
+{
+  "token": "74bb18",
+  "week": 51,
+  "year": 2026,
+  "start": "2026-12-14",
+  "end": "2026-12-18",
+  "published": "2026-12-12",
+  "headline": {
+    "it": "USD in *estrema forza*, botta d'arresto per il CAD",
+    "en": "USD in *extreme strength*, a major setback for CAD"
+  },
+  "summary": {
+    "it": "Questa settimana troviamo al top USD, neutri JPY, GBP, EUR e NZD, deboli CAD e AUD. Il dollaro rimane in estrema forza anche post cash rate, mentre il CAD subisce una botta d'arresto importante dopo settimane di forza. Settimana prossima le notizie più importanti saranno i tassi di interesse europeo e britannico, senza dimenticare PPI e retail sales americani.",
+    "en": "This week USD is on top, JPY, GBP, EUR and NZD are neutral, CAD and AUD are weak. The dollar stays in extreme strength even after the cash rate, while CAD suffers a major setback after weeks of strength. Next week the most important news will be the European and British interest rate decisions, without forgetting US PPI and retail sales."
+  },
+  "key_dates": {
+    "it": "PPI USA mar 15 dic · Retail Sales USA mer 16 dic · BOE e BCE gio 17 dic",
+    "en": "US PPI Tue Dec 15 · US Retail Sales Wed Dec 16 · BOE and ECB Thu Dec 17"
+  },
+  "macro": {
+    "title": {"it": "Cosa guida il mercato", "en": "What is driving the market"},
+    "intro": {
+      "it": "Durante la settimana prossima le notizie più importanti saranno i tassi di interesse europeo e britannico, senza dimenticare PPI e retail sales americani: PPI martedì, retail sales mercoledì, BOE e BCE giovedì.",
+      "en": "Next week the most important news will be the European and British interest rate decisions, without forgetting US PPI and retail sales: PPI on Tuesday, retail sales on Wednesday, BOE and ECB on Thursday."
+    },
+    "drivers": [
+      {
+        "ccy": "USD",
+        "title": {"it": "In estrema forza anche post cash rate", "en": "In extreme strength even after the cash rate"},
+        "body": {
+          "it": "USD rimane in estrema forza anche post cash rate. Sono previsti altri due hikes, dunque attenzione. Martedì alle 14:30 CET Core PPI m/m (atteso 0.2% dallo 0.3%) e PPI m/m (atteso −0.2% dallo 0.3%), mercoledì alle 14:30 CET Core Retail Sales m/m (atteso −0.1% dallo 0.6%) e Retail Sales m/m (atteso 0.0% dallo 0.2%).",
+          "en": "USD stays in extreme strength even after the cash rate. Two more hikes are expected, so be careful. Core PPI m/m (expected 0.2% from 0.3%) and PPI m/m (expected −0.2% from 0.3%) are out Tuesday at 14:30 CET, then Core Retail Sales m/m (expected −0.1% from 0.6%) and Retail Sales m/m (expected 0.0% from 0.2%) on Wednesday at 14:30 CET."
+        }
+      },
+      {
+        "ccy": "EUR · GBP",
+        "title": {"it": "Neutri, niente da sottolineare", "en": "Neutral, nothing to highlight"},
+        "body": {
+          "it": "EUR e GBP neutri, niente da sottolineare, non ci sono state novità. Giovedì però arrivano entrambi i tassi: alle 13:00 CET l'Official Bank Rate BOE (atteso 4.25% dal 4.00%, voti attesi 6-0-3) e alle 14:15 CET il Main Refinancing Rate BCE (atteso 2.90% dal 2.65%), con conferenza stampa alle 14:45.",
+          "en": "EUR and GBP are neutral, nothing to highlight, there has been no news. On Thursday, though, both rate decisions land: the BOE Official Bank Rate at 13:00 CET (expected 4.25% from 4.00%, votes expected 6-0-3) and the ECB Main Refinancing Rate at 14:15 CET (expected 2.90% from 2.65%), with the press conference at 14:45."
+        }
+      },
+      {
+        "ccy": "CAD",
+        "title": {"it": "Debole post cash rate interno", "en": "Weak after its own cash rate"},
+        "body": {
+          "it": "CAD debole post cash rate interno. Una botta d'arresto importante dopo settimane di forza. Lunedì alle 14:30 CET esce il CPI m/m (atteso −0.4% dallo 0.2%), martedì alle 20:20 CET parla il Governatore BOC Macklem.",
+          "en": "CAD is weak after its own cash rate decision. A major setback after weeks of strength. CPI m/m is out Monday at 14:30 CET (expected −0.4% from 0.2%), and BOC Governor Macklem speaks Tuesday at 20:20 CET."
+        }
+      },
+      {
+        "ccy": "AUD · NZD",
+        "title": {"it": "Beta correlati negativi su USD: NZD si difende, AUD soccombe", "en": "Negatively correlated betas on USD: NZD holds, AUD gives way"},
+        "body": {
+          "it": "AUD e NZD non sono in forma essendo beta correlati negativi su USD. NZD riesce a difendersi, AUD soccombe. Mercoledì alle 22:45 CET il GDP q/q neozelandese (atteso 0.5% dallo 0.2%), giovedì alle 01:30 CET l'Employment Change australiano (atteso 20.5K dal −43.5K).",
+          "en": "AUD and NZD are not in shape, being negatively correlated betas on USD. NZD manages to hold up, AUD gives way. New Zealand GDP q/q is out Wednesday at 22:45 CET (expected 0.5% from 0.2%), Australian Employment Change on Thursday at 01:30 CET (expected 20.5K from −43.5K)."
+        }
+      },
+      {
+        "ccy": "JPY",
+        "title": {"it": "Reagisce ai soliti livelli, nessuna novità", "en": "Reacting at the usual levels, nothing new"},
+        "body": {
+          "it": "JPY reagisce ai soliti livelli di interesse, ma non ci sono novità nemmeno su questo fronte. In calendario venerdì, con orario da definire, il BOJ Policy Rate (atteso <1.50% dal <1.25%).",
+          "en": "JPY is reacting at the usual levels of interest, but there is nothing new on this front either. On the calendar: the BOJ Policy Rate on Friday, time to be confirmed (expected <1.50% from <1.25%)."
+        }
+      }
+    ]
+  },
+  "currencies": [
+    {
+      "code": "USD", "score": 6, "rating": "strong",
+      "name": {"it": "Dollaro USA", "en": "US Dollar"},
+      "short": {"it": "In estrema forza anche post cash rate.", "en": "In extreme strength even after the cash rate."},
+      "outlook": {
+        "it": "USD rimane in estrema forza anche post cash rate. Sono previsti altri due hikes, dunque attenzione. Martedì alle 14:30 CET Core PPI m/m (atteso 0.2%, precedente 0.3%) e PPI m/m (atteso −0.2%, precedente 0.3%); mercoledì alle 14:30 CET Core Retail Sales m/m (atteso −0.1%, precedente 0.6%) e Retail Sales m/m (atteso 0.0%, precedente 0.2%).",
+        "en": "USD stays in extreme strength even after the cash rate. Two more hikes are expected, so be careful. Core PPI m/m (expected 0.2%, previous 0.3%) and PPI m/m (expected −0.2%, previous 0.3%) on Tuesday at 14:30 CET; Core Retail Sales m/m (expected −0.1%, previous 0.6%) and Retail Sales m/m (expected 0.0%, previous 0.2%) on Wednesday at 14:30 CET."
+      },
+      "event": {"it": "Retail Sales m/m · mer 16 dic · 14:30 CET", "en": "Retail Sales m/m · Wed Dec 16 · 14:30 CET"}
+    },
+    {
+      "code": "JPY", "score": 1, "rating": "neutral",
+      "name": {"it": "Yen giapponese", "en": "Japanese Yen"},
+      "short": {"it": "Reagisce ai soliti livelli, nessuna novità.", "en": "Reacting at the usual levels, nothing new."},
+      "outlook": {
+        "it": "JPY reagisce ai soliti livelli di interesse, ma non ci sono novità nemmeno su questo fronte. Venerdì, con orario da definire, BOJ Policy Rate (atteso <1.50%, precedente <1.25%) con Monetary Policy Statement e conferenza stampa.",
+        "en": "JPY is reacting at the usual levels of interest, but there is nothing new on this front either. On Friday, time to be confirmed, the BOJ Policy Rate (expected <1.50%, previous <1.25%) with the Monetary Policy Statement and press conference."
+      },
+      "event": {"it": "BOJ Policy Rate · ven 18 dic · orario da definire", "en": "BOJ Policy Rate · Fri Dec 18 · time TBC"}
+    },
+    {
+      "code": "GBP", "score": 1, "rating": "neutral",
+      "name": {"it": "Sterlina britannica", "en": "British Pound"},
+      "short": {"it": "Neutra, nessuna novità.", "en": "Neutral, no news."},
+      "outlook": {
+        "it": "GBP neutra, niente da sottolineare, non ci sono state novità. Settimana piena però: martedì alle 08:00 CET Unemployment Rate (atteso 4.6%), mercoledì alle 08:00 CET CPI y/y (atteso 3.7% dal 3.6%), giovedì alle 13:00 CET l'Official Bank Rate BOE (atteso 4.25% dal 4.00%, voti attesi 6-0-3), venerdì alle 08:00 CET Retail Sales m/m.",
+        "en": "GBP is neutral, nothing to highlight, there has been no news. A busy week though: Unemployment Rate on Tuesday at 08:00 CET (expected 4.6%), CPI y/y on Wednesday at 08:00 CET (expected 3.7% from 3.6%), the BOE Official Bank Rate on Thursday at 13:00 CET (expected 4.25% from 4.00%, votes expected 6-0-3), Retail Sales m/m on Friday at 08:00 CET."
+      },
+      "event": {"it": "BOE Official Bank Rate · gio 17 dic · 13:00 CET", "en": "BOE Official Bank Rate · Thu Dec 17 · 13:00 CET"}
+    },
+    {
+      "code": "EUR", "score": 1, "rating": "neutral",
+      "name": {"it": "Euro", "en": "Euro"},
+      "short": {"it": "Neutro, niente da sottolineare.", "en": "Neutral, nothing to highlight."},
+      "outlook": {
+        "it": "EUR neutro, niente da sottolineare, non ci sono state novità. Mercoledì i PMI flash di Francia e Germania; giovedì alle 14:15 CET il Main Refinancing Rate BCE (atteso 2.90%, precedente 2.65%) con Monetary Policy Statement, conferenza stampa alle 14:45. Giovedì e venerdì anche l'EU Economic Summit.",
+        "en": "EUR is neutral, nothing to highlight, there has been no news. French and German flash PMIs on Wednesday; the ECB Main Refinancing Rate on Thursday at 14:15 CET (expected 2.90%, previous 2.65%) with the Monetary Policy Statement, press conference at 14:45. The EU Economic Summit runs Thursday and Friday."
+      },
+      "event": {"it": "BCE Main Refinancing Rate · gio 17 dic · 14:15 CET", "en": "ECB Main Refinancing Rate · Thu Dec 17 · 14:15 CET"}
+    },
+    {
+      "code": "NZD", "score": 1, "rating": "neutral",
+      "name": {"it": "Dollaro neozelandese", "en": "New Zealand Dollar"},
+      "short": {"it": "Beta su USD, ma riesce a difendersi.", "en": "A beta on USD, but it holds up."},
+      "outlook": {
+        "it": "AUD e NZD non sono in forma essendo beta correlati negativi su USD, ma NZD riesce a difendersi. Mercoledì alle 22:45 CET GDP q/q (atteso 0.5%, precedente 0.2%).",
+        "en": "AUD and NZD are not in shape, being negatively correlated betas on USD, but NZD manages to hold up. GDP q/q on Wednesday at 22:45 CET (expected 0.5%, previous 0.2%)."
+      },
+      "event": {"it": "GDP q/q · mer 16 dic · 22:45 CET", "en": "GDP q/q · Wed Dec 16 · 22:45 CET"}
+    },
+    {
+      "code": "CAD", "score": -4, "rating": "nw",
+      "name": {"it": "Dollaro canadese", "en": "Canadian Dollar"},
+      "short": {"it": "Botta d'arresto dopo settimane di forza.", "en": "A major setback after weeks of strength."},
+      "outlook": {
+        "it": "CAD debole post cash rate interno. Una botta d'arresto importante dopo settimane di forza. Lunedì alle 14:30 CET CPI m/m (atteso −0.4%, precedente 0.2%) con Median, Trimmed e Common CPI; martedì alle 20:20 CET parla il Governatore BOC Macklem.",
+        "en": "CAD is weak after its own cash rate decision. A major setback after weeks of strength. CPI m/m on Monday at 14:30 CET (expected −0.4%, previous 0.2%) with Median, Trimmed and Common CPI; BOC Governor Macklem speaks Tuesday at 20:20 CET."
+      },
+      "event": {"it": "CPI m/m · lun 14 dic · 14:30 CET", "en": "CPI m/m · Mon Dec 14 · 14:30 CET"}
+    },
+    {
+      "code": "AUD", "score": -6, "rating": "weak",
+      "name": {"it": "Dollaro australiano", "en": "Australian Dollar"},
+      "short": {"it": "Beta correlato negativo su USD, soccombe.", "en": "A negatively correlated beta on USD, giving way."},
+      "outlook": {
+        "it": "AUD e NZD non sono in forma essendo beta correlati negativi su USD: NZD riesce a difendersi, AUD soccombe. Giovedì alle 01:30 CET Employment Change (atteso 20.5K, precedente −43.5K) e Unemployment Rate (atteso 4.9%).",
+        "en": "AUD and NZD are not in shape, being negatively correlated betas on USD: NZD manages to hold up, AUD gives way. Employment Change on Thursday at 01:30 CET (expected 20.5K, previous −43.5K) and Unemployment Rate (expected 4.9%)."
+      },
+      "event": {"it": "Employment Change · gio 17 dic · 01:30 CET", "en": "Employment Change · Thu Dec 17 · 01:30 CET"}
+    }
+  ],
+  "matrix": {
+    "EUR": {"USD": -1, "GBP": 0, "CAD": 1, "JPY": 0, "AUD": 1, "NZD": 0},
+    "USD": {"EUR": 1, "GBP": 1, "CAD": 1, "JPY": 1, "AUD": 1, "NZD": 1},
+    "GBP": {"EUR": 0, "USD": -1, "CAD": 1, "JPY": 0, "AUD": 1, "NZD": 0},
+    "CAD": {"EUR": -1, "USD": -1, "GBP": -1, "JPY": -1, "AUD": 1, "NZD": -1},
+    "JPY": {"EUR": 0, "USD": -1, "GBP": 0, "CAD": 1, "AUD": 1, "NZD": 0},
+    "AUD": {"EUR": -1, "USD": -1, "GBP": -1, "CAD": -1, "JPY": -1, "NZD": -1},
+    "NZD": {"EUR": 0, "USD": -1, "GBP": 0, "CAD": 1, "JPY": 0, "AUD": 1}
+  },
+  "history": {
+    "weeks": [46, 47, 48, 49, 50, 51],
+    "scores": {
+      "USD": [6, 6, 5, -1, 5, 6],
+      "JPY": [2, 4, 5, 4, 1, 1],
+      "AUD": [-6, -6, -6, -6, -3, -6],
+      "GBP": [2, 0, -4, -1, 1, 1],
+      "EUR": [2, 0, 2, -1, -3, 1],
+      "CAD": [-2, -4, 0, 6, 5, -4],
+      "NZD": [-4, 0, -2, -1, -6, 1]
+    }
+  },
+  "calendar": {
+    "intro": {
+      "it": "Settimana dei tassi europeo e britannico, giovedì con BOE alle 13:00 e BCE alle 14:15, senza dimenticare PPI americano martedì e retail sales mercoledì. Venerdì, con orario da definire, anche la BOJ.",
+      "en": "A week of European and British rate decisions, on Thursday with the BOE at 13:00 and the ECB at 14:15, without forgetting US PPI on Tuesday and retail sales on Wednesday. The BOJ also decides on Friday, time to be confirmed."
+    },
+    "events": [
+      {"date": "2026-12-14", "time": "14:30", "ccy": "CAD", "impact": "high", "event": "CPI m/m", "forecast": "−0.4%", "previous": "0.2%"},
+      {"date": "2026-12-14", "time": "14:30", "ccy": "CAD", "impact": "high", "event": "Median CPI y/y", "forecast": "2.1%", "previous": "2.0%"},
+      {"date": "2026-12-14", "time": "14:30", "ccy": "CAD", "impact": "high", "event": "Trimmed CPI y/y", "forecast": "1.9%", "previous": "1.8%"},
+      {"date": "2026-12-14", "time": "14:30", "ccy": "CAD", "impact": "med", "event": "Common CPI y/y", "forecast": "2.6%", "previous": "2.5%"},
+      {"date": "2026-12-15", "time": "08:00", "ccy": "GBP", "impact": "high", "event": "Unemployment Rate", "forecast": "4.6%", "previous": "4.6%"},
+      {"date": "2026-12-15", "time": "08:00", "ccy": "GBP", "impact": "med", "event": "Average Earnings Index 3m/y", "forecast": "3.4%", "previous": "3.6%"},
+      {"date": "2026-12-15", "time": "14:30", "ccy": "USD", "impact": "high", "event": "Core PPI m/m", "forecast": "0.2%", "previous": "0.3%"},
+      {"date": "2026-12-15", "time": "14:30", "ccy": "USD", "impact": "high", "event": "PPI m/m", "forecast": "−0.2%", "previous": "0.3%"},
+      {"date": "2026-12-15", "time": "20:20", "ccy": "CAD", "impact": "med", "event": "BOC Gov Macklem Speaks"},
+      {"date": "2026-12-16", "time": "08:00", "ccy": "GBP", "impact": "high", "event": "CPI y/y", "forecast": "3.7%", "previous": "3.6%"},
+      {"date": "2026-12-16", "time": "09:15", "ccy": "EUR", "impact": "med", "event": "French Flash Manufacturing PMI", "forecast": "48.0", "previous": "47.6"},
+      {"date": "2026-12-16", "time": "09:15", "ccy": "EUR", "impact": "med", "event": "French Flash Services PMI", "forecast": "48.1", "previous": "47.7"},
+      {"date": "2026-12-16", "time": "09:30", "ccy": "EUR", "impact": "med", "event": "German Flash Manufacturing PMI", "forecast": "54.8", "previous": "55.1"},
+      {"date": "2026-12-16", "time": "09:30", "ccy": "EUR", "impact": "med", "event": "German Flash Services PMI", "forecast": "54.7", "previous": "55.1"},
+      {"date": "2026-12-16", "time": "10:30", "ccy": "GBP", "impact": "med", "event": "Flash Manufacturing PMI", "forecast": "52.9", "previous": "53.0"},
+      {"date": "2026-12-16", "time": "10:30", "ccy": "GBP", "impact": "med", "event": "Flash Services PMI", "forecast": "53.0", "previous": "53.3"},
+      {"date": "2026-12-16", "time": "14:30", "ccy": "USD", "impact": "high", "event": "Core Retail Sales m/m", "forecast": "−0.1%", "previous": "0.6%"},
+      {"date": "2026-12-16", "time": "14:30", "ccy": "USD", "impact": "high", "event": "Retail Sales m/m", "forecast": "0.0%", "previous": "0.2%"},
+      {"date": "2026-12-16", "time": "22:45", "ccy": "NZD", "impact": "high", "event": "GDP q/q", "forecast": "0.5%", "previous": "0.2%"},
+      {"date": "2026-12-17", "time": "01:30", "ccy": "AUD", "impact": "high", "event": "Employment Change", "forecast": "20.5K", "previous": "−43.5K"},
+      {"date": "2026-12-17", "time": "01:30", "ccy": "AUD", "impact": "high", "event": "Unemployment Rate", "forecast": "4.9%", "previous": "4.9%"},
+      {"date": "2026-12-17", "time": "Day 1", "ccy": "EUR", "impact": "med", "event": "EU Economic Summit"},
+      {"date": "2026-12-17", "time": "13:00", "ccy": "GBP", "impact": "high", "event": "Monetary Policy Summary"},
+      {"date": "2026-12-17", "time": "13:00", "ccy": "GBP", "impact": "high", "event": "MPC Official Bank Rate Votes", "forecast": "6-0-3", "previous": "9-0-0"},
+      {"date": "2026-12-17", "time": "13:00", "ccy": "GBP", "impact": "high", "event": "Official Bank Rate", "forecast": "4.25%", "previous": "4.00%", "key": true},
+      {"date": "2026-12-17", "time": "14:15", "ccy": "EUR", "impact": "high", "event": "Main Refinancing Rate", "forecast": "2.90%", "previous": "2.65%", "key": true},
+      {"date": "2026-12-17", "time": "14:15", "ccy": "EUR", "impact": "high", "event": "Monetary Policy Statement"},
+      {"date": "2026-12-17", "time": "14:30", "ccy": "USD", "impact": "med", "event": "Philly Fed Manufacturing Index", "forecast": "11.8", "previous": "6.3"},
+      {"date": "2026-12-17", "time": "14:45", "ccy": "EUR", "impact": "high", "event": "ECB Press Conference"},
+      {"date": "2026-12-18", "time": "Tentative", "ccy": "JPY", "impact": "high", "event": "BOJ Policy Rate", "forecast": "<1.50%", "previous": "<1.25%"},
+      {"date": "2026-12-18", "time": "Tentative", "ccy": "JPY", "impact": "high", "event": "Monetary Policy Statement"},
+      {"date": "2026-12-18", "time": "Tentative", "ccy": "JPY", "impact": "high", "event": "BOJ Press Conference"},
+      {"date": "2026-12-18", "time": "08:00", "ccy": "GBP", "impact": "med", "event": "Retail Sales m/m", "forecast": "−0.2%", "previous": "0.7%"},
+      {"date": "2026-12-18", "time": "Day 2", "ccy": "EUR", "impact": "med", "event": "EU Economic Summit"},
+      {"date": "2026-12-18", "time": "16:00", "ccy": "USD", "impact": "med", "event": "Revised UoM Consumer Sentiment", "forecast": "55.8", "previous": "55.7"},
+      {"date": "2026-12-18", "time": "16:00", "ccy": "USD", "impact": "med", "event": "Revised UoM Inflation Expectations", "previous": "3.5%"}
+    ]
+  },
+  "watchlist": {
+    "intro": {
+      "it": "Durante la settimana prossima le notizie più importanti saranno i tassi di interesse europeo e britannico, senza dimenticare PPI e retail sales americani. Attenzione dunque a EURUSD, USDJPY e GBPUSD.",
+      "en": "Next week the most important news will be the European and British interest rate decisions, without forgetting US PPI and retail sales. So keep an eye on EURUSD, USDJPY and GBPUSD."
+    },
+    "pairs": [
+      {
+        "pair": "EURUSD",
+        "reason": {"it": "EUR neutro vs USD in estrema forza", "en": "Neutral EUR vs USD in extreme strength"},
+        "focus": {"it": "BCE giovedì 14:15 + PPI e retail sales USA", "en": "ECB Thursday 14:15 + US PPI and retail sales"}
+      },
+      {
+        "pair": "USDJPY",
+        "reason": {"it": "USD in estrema forza vs JPY neutro", "en": "USD in extreme strength vs neutral JPY"},
+        "focus": {"it": "PPI martedì e retail sales mercoledì, BOJ venerdì", "en": "PPI Tuesday and retail sales Wednesday, BOJ Friday"}
+      },
+      {
+        "pair": "GBPUSD",
+        "reason": {"it": "GBP neutra vs USD in estrema forza", "en": "Neutral GBP vs USD in extreme strength"},
+        "focus": {"it": "BOE giovedì 13:00 + PPI e retail sales USA", "en": "BOE Thursday 13:00 + US PPI and retail sales"}
+      }
+    ],
+    "note": {
+      "it": "Durante la settimana prossima le notizie più importanti saranno i tassi di interesse europeo e britannico: giovedì alle 13:00 CET la BOE (Official Bank Rate atteso 4.25% dal 4.00%) e alle 14:15 CET la BCE (Main Refinancing Rate atteso 2.90% dal 2.65%). Senza dimenticare PPI americano martedì e retail sales mercoledì, entrambi alle 14:30 CET. USD rimane in estrema forza anche post cash rate e sono previsti altri due hikes, dunque attenzione. Le tre coppie in watchlist mettono il dollaro contro EUR, JPY e GBP: EURUSD, USDJPY e GBPUSD.",
+      "en": "Next week the most important news will be the European and British interest rate decisions: the BOE on Thursday at 13:00 CET (Official Bank Rate expected 4.25% from 4.00%) and the ECB at 14:15 CET (Main Refinancing Rate expected 2.90% from 2.65%). Without forgetting US PPI on Tuesday and retail sales on Wednesday, both at 14:30 CET. USD stays in extreme strength even after the cash rate, and two more hikes are expected, so be careful. The three watchlist pairs put the dollar against EUR, JPY and GBP: EURUSD, USDJPY and GBPUSD."
+    }
+  },
+  "images": []
+}
