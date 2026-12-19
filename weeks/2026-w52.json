@@ -1,0 +1,201 @@
+{
+  "token": "ff75a1",
+  "week": 52,
+  "year": 2026,
+  "start": "2026-12-21",
+  "end": "2026-12-25",
+  "published": "2026-12-19",
+  "headline": {
+    "it": "USD continua la sua *marcia trionfale*, EUR e GBP debolissimi",
+    "en": "USD keeps up its *triumphal march*, EUR and GBP very weak"
+  },
+  "summary": {
+    "it": "Questa settimana troviamo al top USD seguito da JPY, neutri CAD e NZD con AUD leggermente più debole. Nel fondo della classifica invece EUR e GBP. USD continua imperterrito la sua marcia trionfale di fine anno: non mettiamoci contro a meccanismi macro troppo importanti, non è il momento di fare gli eroi. Consiglio spassionato: riposiamoci le prossime due settimane.",
+    "en": "This week USD is on top, followed by JPY, with CAD and NZD neutral and AUD slightly weaker. At the bottom of the ranking, EUR and GBP. USD relentlessly continues its year-end triumphal march: let's not go against macro forces that are too big, this is not the time to play the hero. Honest advice: let's rest for the next two weeks."
+  },
+  "key_dates": {
+    "it": "Core PCE e GDP USA, GDP CAD mer 23 dic · BOJ Ueda gio 24 dic · Tokyo Core CPI ven 25 dic",
+    "en": "US Core PCE and GDP, CAD GDP Wed Dec 23 · BOJ Ueda Thu Dec 24 · Tokyo Core CPI Fri Dec 25"
+  },
+  "macro": {
+    "title": {"it": "Cosa guida il mercato", "en": "What is driving the market"},
+    "intro": {
+      "it": "USD continua imperterrito la sua marcia trionfale di fine anno. Non mettiamoci contro a meccanismi macro troppo importanti, non è il momento di fare gli eroi. Settimana corta per le feste: i dati principali si concentrano mercoledì alle 14:30 CET.",
+      "en": "USD relentlessly continues its year-end triumphal march. Let's not go against macro forces that are too big, this is not the time to play the hero. A short holiday week: the main data are concentrated on Wednesday at 14:30 CET."
+    },
+    "drivers": [
+      {
+        "ccy": "USD",
+        "title": {"it": "La marcia trionfale di fine anno", "en": "The year-end triumphal march"},
+        "body": {
+          "it": "USD continua imperterrito la sua marcia trionfale di fine anno. Non mettiamoci contro a meccanismi macro troppo importanti, non è il momento di fare gli eroi. Martedì alle 16:00 CET CB Consumer Confidence (atteso 101.6 dal 103.3); mercoledì alle 14:30 CET Core PCE Price Index m/m (atteso 0.2% dallo 0.3%) e Final GDP q/q (atteso 4.3% dal 4.3%).",
+          "en": "USD relentlessly continues its year-end triumphal march. Let's not go against macro forces that are too big, this is not the time to play the hero. CB Consumer Confidence on Tuesday at 16:00 CET (expected 101.6 from 103.3); Core PCE Price Index m/m (expected 0.2% from 0.3%) and Final GDP q/q (expected 4.3% from 4.3%) on Wednesday at 14:30 CET."
+        }
+      },
+      {
+        "ccy": "JPY",
+        "title": {"it": "Si riprende dopo le esternazioni della BOJ", "en": "Recovering after the BOJ's remarks"},
+        "body": {
+          "it": "JPY si riprende dopo le esternazioni della BOJ. Inizio 2027 potrebbe essere interessante ed è un trade, quello short su UJ, che hanno sottolineato tante banche. Giovedì, con orario da definire, parla il Governatore BOJ Ueda; venerdì alle 00:30 CET Tokyo Core CPI y/y (atteso 3.2% dal 2.9%).",
+          "en": "JPY is recovering after the BOJ's remarks. Early 2027 could be interesting, and the short UJ trade is one that many banks have highlighted. BOJ Governor Ueda speaks on Thursday, time to be confirmed; Tokyo Core CPI y/y on Friday at 00:30 CET (expected 3.2% from 2.9%)."
+        }
+      },
+      {
+        "ccy": "EUR · GBP",
+        "title": {"it": "Debolissimi, nulla da fare per il continente europeo", "en": "Very weak, nothing doing for the European continent"},
+        "body": {
+          "it": "EUR e GBP debolissimi, nulla da fare per le monete del continente europeo. Dati deboli, cash rate fermi, GBP, e banche centrali non troppo propositive.",
+          "en": "EUR and GBP are very weak, nothing doing for the currencies of the European continent. Weak data, rates on hold for GBP, and central banks that are not very proactive."
+        }
+      },
+      {
+        "ccy": "CAD",
+        "title": {"it": "Neutro dopo una settimana disastrosa", "en": "Neutral after a disastrous week"},
+        "body": {
+          "it": "CAD neutro dopo una settimana disastrosa. CPI in discesa, un buon segno per l'economia canadese. Mercoledì alle 14:30 CET GDP m/m (atteso 0.2% dal −0.3%).",
+          "en": "CAD is neutral after a disastrous week. CPI is coming down, a good sign for the Canadian economy. GDP m/m on Wednesday at 14:30 CET (expected 0.2% from −0.3%)."
+        }
+      },
+      {
+        "ccy": "AUD · NZD",
+        "title": {"it": "Rientrano leggermente", "en": "A slight recovery"},
+        "body": {
+          "it": "AUD e NZD rientrano leggermente su dati abbastanza decenti australiani e il rallentamento nelle ultime sedute di USD.",
+          "en": "AUD and NZD recover slightly on fairly decent Australian data and the slowdown of USD in the last few sessions."
+        }
+      }
+    ]
+  },
+  "currencies": [
+    {
+      "code": "USD", "score": 6, "rating": "strong",
+      "name": {"it": "Dollaro USA", "en": "US Dollar"},
+      "short": {"it": "Marcia trionfale di fine anno.", "en": "A year-end triumphal march."},
+      "outlook": {
+        "it": "USD continua imperterrito la sua marcia trionfale di fine anno. Non mettiamoci contro a meccanismi macro troppo importanti, non è il momento di fare gli eroi. Martedì alle 16:00 CET CB Consumer Confidence (atteso 101.6, precedente 103.3); mercoledì alle 14:30 CET Core PCE Price Index m/m (atteso 0.2%, precedente 0.3%), Final GDP q/q (atteso 4.3%, precedente 4.3%) e Final GDP Price Index q/q (atteso 1.9%, precedente 1.9%).",
+        "en": "USD relentlessly continues its year-end triumphal march. Let's not go against macro forces that are too big, this is not the time to play the hero. CB Consumer Confidence on Tuesday at 16:00 CET (expected 101.6, previous 103.3); Core PCE Price Index m/m (expected 0.2%, previous 0.3%), Final GDP q/q (expected 4.3%, previous 4.3%) and Final GDP Price Index q/q (expected 1.9%, previous 1.9%) on Wednesday at 14:30 CET."
+      },
+      "event": {"it": "Core PCE Price Index m/m · mer 23 dic · 14:30 CET", "en": "Core PCE Price Index m/m · Wed Dec 23 · 14:30 CET"}
+    },
+    {
+      "code": "JPY", "score": 4, "rating": "ns",
+      "name": {"it": "Yen giapponese", "en": "Japanese Yen"},
+      "short": {"it": "Si riprende dopo le esternazioni della BOJ.", "en": "Recovering after the BOJ's remarks."},
+      "outlook": {
+        "it": "JPY si riprende dopo le esternazioni della BOJ. Inizio 2027 potrebbe essere interessante ed è un trade, quello short su UJ, che hanno sottolineato tante banche. Giovedì, con orario da definire, parla il Governatore BOJ Ueda; venerdì alle 00:30 CET Tokyo Core CPI y/y (atteso 3.2%, precedente 2.9%).",
+        "en": "JPY is recovering after the BOJ's remarks. Early 2027 could be interesting, and the short UJ trade is one that many banks have highlighted. BOJ Governor Ueda speaks on Thursday, time to be confirmed; Tokyo Core CPI y/y on Friday at 00:30 CET (expected 3.2%, previous 2.9%)."
+      },
+      "event": {"it": "BOJ Gov Ueda Speaks · gio 24 dic · orario da definire", "en": "BOJ Gov Ueda Speaks · Thu Dec 24 · time TBC"}
+    },
+    {
+      "code": "CAD", "score": 1, "rating": "neutral",
+      "name": {"it": "Dollaro canadese", "en": "Canadian Dollar"},
+      "short": {"it": "Neutro dopo una settimana disastrosa.", "en": "Neutral after a disastrous week."},
+      "outlook": {
+        "it": "CAD neutro dopo una settimana disastrosa. CPI in discesa, un buon segno per l'economia canadese. Mercoledì alle 14:30 CET GDP m/m (atteso 0.2%, precedente −0.3%).",
+        "en": "CAD is neutral after a disastrous week. CPI is coming down, a good sign for the Canadian economy. GDP m/m on Wednesday at 14:30 CET (expected 0.2%, previous −0.3%)."
+      },
+      "event": {"it": "GDP m/m · mer 23 dic · 14:30 CET", "en": "GDP m/m · Wed Dec 23 · 14:30 CET"}
+    },
+    {
+      "code": "NZD", "score": 1, "rating": "neutral",
+      "name": {"it": "Dollaro neozelandese", "en": "New Zealand Dollar"},
+      "short": {"it": "Rientra leggermente.", "en": "A slight recovery."},
+      "outlook": {
+        "it": "AUD e NZD rientrano leggermente su dati abbastanza decenti australiani e il rallentamento nelle ultime sedute di USD.",
+        "en": "AUD and NZD recover slightly on fairly decent Australian data and the slowdown of USD in the last few sessions."
+      }
+    },
+    {
+      "code": "AUD", "score": -2, "rating": "neutral",
+      "name": {"it": "Dollaro australiano", "en": "Australian Dollar"},
+      "short": {"it": "Neutro, leggermente più debole.", "en": "Neutral, slightly weaker."},
+      "outlook": {
+        "it": "AUD leggermente più debole tra i neutri. AUD e NZD rientrano leggermente su dati abbastanza decenti australiani e il rallentamento nelle ultime sedute di USD.",
+        "en": "AUD is slightly weaker among the neutrals. AUD and NZD recover slightly on fairly decent Australian data and the slowdown of USD in the last few sessions."
+      }
+    },
+    {
+      "code": "GBP", "score": -5, "rating": "neutral",
+      "name": {"it": "Sterlina britannica", "en": "British Pound"},
+      "short": {"it": "Debolissima, cash rate fermi.", "en": "Very weak, rates on hold."},
+      "outlook": {
+        "it": "EUR e GBP debolissimi, nulla da fare per le monete del continente europeo. Dati deboli, cash rate fermi, GBP, e banche centrali non troppo propositive.",
+        "en": "EUR and GBP are very weak, nothing doing for the currencies of the European continent. Weak data, rates on hold for GBP, and central banks that are not very proactive."
+      }
+    },
+    {
+      "code": "EUR", "score": -5, "rating": "weak",
+      "name": {"it": "Euro", "en": "Euro"},
+      "short": {"it": "Debolissimo, nulla da fare.", "en": "Very weak, nothing doing."},
+      "outlook": {
+        "it": "EUR e GBP debolissimi, nulla da fare per le monete del continente europeo. Dati deboli e banche centrali non troppo propositive.",
+        "en": "EUR and GBP are very weak, nothing doing for the currencies of the European continent. Weak data and central banks that are not very proactive."
+      }
+    }
+  ],
+  "matrix": {
+    "EUR": {"USD": -1, "GBP": 0, "CAD": -1, "JPY": -1, "AUD": -1, "NZD": -1},
+    "USD": {"EUR": 1, "GBP": 1, "CAD": 1, "JPY": 1, "AUD": 1, "NZD": 1},
+    "GBP": {"EUR": 0, "USD": -1, "CAD": -1, "JPY": -1, "AUD": -1, "NZD": -1},
+    "CAD": {"EUR": 1, "USD": -1, "GBP": 1, "JPY": -1, "AUD": 1, "NZD": 0},
+    "JPY": {"EUR": 1, "USD": -1, "GBP": 1, "CAD": 1, "AUD": 1, "NZD": 1},
+    "AUD": {"EUR": 1, "USD": -1, "GBP": 1, "CAD": -1, "JPY": -1, "NZD": -1},
+    "NZD": {"EUR": 1, "USD": -1, "GBP": 1, "CAD": 0, "JPY": -1, "AUD": 1}
+  },
+  "history": {
+    "weeks": [47, 48, 49, 50, 51, 52],
+    "scores": {
+      "USD": [6, 5, -1, 5, 6, 6],
+      "JPY": [4, 5, 4, 1, 1, 4],
+      "AUD": [-6, -6, -6, -3, -6, -2],
+      "GBP": [0, -4, -1, 1, 1, -5],
+      "EUR": [0, 2, -1, -3, 1, -5],
+      "CAD": [-4, 0, 6, 5, -4, 1],
+      "NZD": [0, -2, -1, -6, 1, 1]
+    }
+  },
+  "calendar": {
+    "intro": {
+      "it": "Settimana corta per le feste. Il cuore è mercoledì alle 14:30 CET con Core PCE e GDP finale americani insieme al GDP canadese; giovedì parla Ueda della BOJ e venerdì esce il Tokyo Core CPI.",
+      "en": "A short holiday week. The core is Wednesday at 14:30 CET with US Core PCE and final GDP together with Canadian GDP; BOJ's Ueda speaks on Thursday and Tokyo Core CPI is out on Friday."
+    },
+    "events": [
+      {"date": "2026-12-22", "time": "16:00", "ccy": "USD", "impact": "med", "event": "CB Consumer Confidence", "forecast": "101.6", "previous": "103.3"},
+      {"date": "2026-12-23", "time": "14:30", "ccy": "CAD", "impact": "high", "event": "GDP m/m", "forecast": "0.2%", "previous": "−0.3%"},
+      {"date": "2026-12-23", "time": "14:30", "ccy": "USD", "impact": "high", "event": "Core PCE Price Index m/m", "forecast": "0.2%", "previous": "0.3%"},
+      {"date": "2026-12-23", "time": "14:30", "ccy": "USD", "impact": "high", "event": "Final GDP q/q", "forecast": "4.3%", "previous": "4.3%"},
+      {"date": "2026-12-23", "time": "14:30", "ccy": "USD", "impact": "med", "event": "Final GDP Price Index q/q", "forecast": "1.9%", "previous": "1.9%"},
+      {"date": "2026-12-24", "time": "Tentative", "ccy": "JPY", "impact": "high", "event": "BOJ Gov Ueda Speaks"},
+      {"date": "2026-12-25", "time": "00:30", "ccy": "JPY", "impact": "med", "event": "Tokyo Core CPI y/y", "forecast": "3.2%", "previous": "2.9%"}
+    ]
+  },
+  "watchlist": {
+    "intro": {
+      "it": "Consiglio spassionato: riposiamoci le prossime due settimane. Per la watchlist, teniamo a mente EURUSD, USDJPY e USDCAD.",
+      "en": "Honest advice: let's rest for the next two weeks. For the watchlist, let's keep in mind EURUSD, USDJPY and USDCAD."
+    },
+    "pairs": [
+      {
+        "pair": "EURUSD",
+        "reason": {"it": "EUR debolissimo vs USD in marcia trionfale", "en": "Very weak EUR vs USD on its triumphal march"},
+        "focus": {"it": "Core PCE e GDP USA mercoledì 14:30", "en": "US Core PCE and GDP Wednesday 14:30"}
+      },
+      {
+        "pair": "USDJPY",
+        "reason": {"it": "Short su UJ sottolineato da tante banche per inizio 2027", "en": "Short UJ highlighted by many banks for early 2027"},
+        "focus": {"it": "Ueda giovedì, Tokyo Core CPI venerdì", "en": "Ueda Thursday, Tokyo Core CPI Friday"}
+      },
+      {
+        "pair": "USDCAD",
+        "reason": {"it": "USD in forza vs CAD neutro dopo una settimana disastrosa", "en": "Strong USD vs neutral CAD after a disastrous week"},
+        "focus": {"it": "GDP CAD e dati USA mercoledì 14:30", "en": "CAD GDP and US data Wednesday 14:30"}
+      }
+    ],
+    "note": {
+      "it": "Consiglio spassionato: riposiamoci le prossime due settimane. USD continua imperterrito la sua marcia trionfale di fine anno: non mettiamoci contro a meccanismi macro troppo importanti, non è il momento di fare gli eroi. JPY si riprende dopo le esternazioni della BOJ e inizio 2027 potrebbe essere interessante: lo short su UJ è un trade che hanno sottolineato tante banche. Per la watchlist teniamo a mente EURUSD, USDJPY e USDCAD.",
+      "en": "Honest advice: let's rest for the next two weeks. USD relentlessly continues its year-end triumphal march: let's not go against macro forces that are too big, this is not the time to play the hero. JPY is recovering after the BOJ's remarks and early 2027 could be interesting: short UJ is a trade that many banks have highlighted. For the watchlist, let's keep in mind EURUSD, USDJPY and USDCAD."
+    }
+  },
+  "images": []
+}
