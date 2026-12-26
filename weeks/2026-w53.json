@@ -1,0 +1,366 @@
+{
+  "token": "130199",
+  "week": 53,
+  "year": 2026,
+  "start": "2026-12-28",
+  "end": "2027-01-01",
+  "published": "2026-12-26",
+  "headline": {
+    "it": "CAD, NZD e AUD al top, USD *rallenta*",
+    "en": "CAD, NZD and AUD on top, USD *slows down*"
+  },
+  "summary": {
+    "it": "Questa settimana troviamo al top CAD, NZD e AUD, neutro JPY, più deboli le altre currencies (USD, GBP e EUR). Durante l'intera settimana non è successo un granché, nulla di concreto da segnalare, se non un rallentamento fisiologico, seppur momentaneo, di USD.",
+    "en": "This week CAD, NZD and AUD are on top, JPY is neutral, and the other currencies (USD, GBP and EUR) are weaker. Not much happened all week, nothing concrete to report except a natural, if temporary, slowdown for USD."
+  },
+  "key_dates": {
+    "it": "FOMC Meeting Minutes mer 30 dic · 20:00 CET",
+    "en": "FOMC Meeting Minutes Wed Dec 30 · 20:00 CET"
+  },
+  "macro": {
+    "title": {
+      "it": "Cosa guida il mercato",
+      "en": "What is driving the market"
+    },
+    "intro": {
+      "it": "Durante l'intera settimana non è successo un granché, nulla di concreto da segnalare, se non un rallentamento fisiologico, seppur momentaneo, di USD. Questo ha fatto prendere forza a NZD e AUD, ma niente di più ragazzi.",
+      "en": "Not much happened all week, nothing concrete to report except a natural, if temporary, slowdown for USD. This gave NZD and AUD some strength, but nothing more than that, guys."
+    },
+    "drivers": [
+      {
+        "ccy": "USD",
+        "title": {
+          "it": "Rallentamento fisiologico, seppur momentaneo",
+          "en": "A natural, if temporary, slowdown"
+        },
+        "body": {
+          "it": "Rallentamento fisiologico, seppur momentaneo, di USD. CB Consumer Confidence a 92.2, ben sotto il 101.6 atteso. Final GDP q/q al 4.3% e Core PCE m/m allo 0.2%, entrambi in linea; il Core PCE annuo sale però al 3.4%, massimo da tre anni. Mercoledì alle 20:00 CET le minute della FOMC.",
+          "en": "A natural, if temporary, slowdown for USD. CB Consumer Confidence came in at 92.2, well below the 101.6 expected. Final GDP q/q at 4.3% and Core PCE m/m at 0.2% were both in line, but annual Core PCE rose to 3.4%, a three-year high. FOMC minutes on Wednesday at 20:00 CET."
+        }
+      },
+      {
+        "ccy": "CAD",
+        "title": {
+          "it": "Al top della classifica",
+          "en": "At the top of the ranking"
+        },
+        "body": {
+          "it": "CAD al top questa settimana insieme a NZD e AUD. GDP m/m di ottobre a 0.2%, in linea con le attese e in ripresa dal −0.3% di settembre, spinto dal settore minerario, petrolio e gas (+3.2%). Attenzione però: la stima preliminare di novembre è −0.1%.",
+          "en": "CAD is at the top this week together with NZD and AUD. October GDP m/m came in at 0.2%, in line with expectations and recovering from −0.3% in September, driven by mining, oil and gas (+3.2%). One caution: the advance estimate for November is −0.1%."
+        }
+      },
+      {
+        "ccy": "AUD · NZD",
+        "title": {
+          "it": "Prendono forza, ma niente di più",
+          "en": "Gaining strength, but nothing more"
+        },
+        "body": {
+          "it": "Il rallentamento di USD ha fatto prendere forza a NZD e AUD, ma niente di più ragazzi. AUDUSD è tornato in area 0.6500, ai massimi di una settimana, dopo essere sceso sotto 0.6400 il 16 dicembre. Le minute della RBA di martedì confermano il cash rate fermo al 4.85%, con rialzi e tagli entrambi possibili nel 2027. NZDUSD è risalito da circa 0.5317 del 17 dicembre a 0.5374 del 22. Sullo sfondo c'è il rialzo della RBNZ al 3.00% del 9 dicembre.",
+          "en": "The USD slowdown gave NZD and AUD some strength, but nothing more than that, guys. AUDUSD moved back to the 0.6500 area, a one-week high, after dipping below 0.6400 on December 16. Tuesday's RBA minutes confirm the cash rate on hold at 4.85%, with both hikes and cuts possible in 2027. NZDUSD climbed from around 0.5317 on December 17 to 0.5374 on December 22. In the background, the RBNZ's hike to 3.00% on December 9."
+        }
+      },
+      {
+        "ccy": "JPY",
+        "title": {
+          "it": "Neutro",
+          "en": "Neutral"
+        },
+        "body": {
+          "it": "JPY neutro questa settimana. Dopo il rialzo della BOJ all'1.50%, giovedì Ueda ha ribadito che i tassi continueranno a salire in linea con economia e prezzi, senza dare una data. Tokyo Core CPI y/y al 3.1%, sotto il 3.2% atteso ma sopra il 2.9% precedente.",
+          "en": "JPY is neutral this week. After the BOJ's hike to 1.50%, Ueda reiterated on Thursday that rates will keep rising in line with the economy and prices, without giving a date. Tokyo Core CPI y/y came in at 3.1%, below the 3.2% expected but above the previous 2.9%."
+        }
+      },
+      {
+        "ccy": "EUR · GBP",
+        "title": {
+          "it": "Tra le più deboli",
+          "en": "Among the weakest"
+        },
+        "body": {
+          "it": "EUR e GBP restano tra le currencies più deboli. Nemmeno il terzo rialzo dell'anno della BCE, che ha portato il tasso sui depositi al 2.75%, è bastato a dare slancio: EURUSD il 24 dicembre era in area 1.0680. Il GDP britannico del terzo trimestre è stato rivisto al ribasso, dallo 0.7% allo 0.6%. Pesa ancora la decisione della BOE di tenere i tassi fermi.",
+          "en": "EUR and GBP remain among the weakest currencies. Not even the ECB's third hike of the year, which took the deposit rate to 2.75%, was enough to give it momentum: EURUSD was around 1.0680 on December 24. UK third-quarter GDP was revised down from 0.7% to 0.6%. The BOE's decision to keep rates on hold is still weighing."
+        }
+      }
+    ]
+  },
+  "currencies": [
+    {
+      "code": "CAD",
+      "score": 4,
+      "rating": "ns",
+      "name": {
+        "it": "Dollaro canadese",
+        "en": "Canadian Dollar"
+      },
+      "short": {
+        "it": "Al top della classifica.",
+        "en": "At the top of the ranking."
+      },
+      "outlook": {
+        "it": "CAD al top questa settimana insieme a NZD e AUD. GDP m/m di ottobre a 0.2%, in linea con le attese e in ripresa dal −0.3% di settembre, spinto dal settore minerario, petrolio e gas (+3.2%). Attenzione però: la stima preliminare di novembre è −0.1%.",
+        "en": "CAD is at the top this week together with NZD and AUD. October GDP m/m came in at 0.2%, in line with expectations and recovering from −0.3% in September, driven by mining, oil and gas (+3.2%). One caution: the advance estimate for November is −0.1%."
+      }
+    },
+    {
+      "code": "NZD",
+      "score": 4,
+      "rating": "ns",
+      "name": {
+        "it": "Dollaro neozelandese",
+        "en": "New Zealand Dollar"
+      },
+      "short": {
+        "it": "Prende forza sul rallentamento di USD.",
+        "en": "Gains strength on the USD slowdown."
+      },
+      "outlook": {
+        "it": "Il rallentamento di USD ha fatto prendere forza a NZD e AUD, ma niente di più ragazzi. NZDUSD è risalito da circa 0.5317 del 17 dicembre a 0.5374 del 22. Sullo sfondo c'è il rialzo della RBNZ al 3.00% del 9 dicembre.",
+        "en": "The USD slowdown gave NZD and AUD some strength, but nothing more than that, guys. NZDUSD climbed from around 0.5317 on December 17 to 0.5374 on December 22. In the background, the RBNZ's hike to 3.00% on December 9."
+      }
+    },
+    {
+      "code": "AUD",
+      "score": 4,
+      "rating": "ns",
+      "name": {
+        "it": "Dollaro australiano",
+        "en": "Australian Dollar"
+      },
+      "short": {
+        "it": "Prende forza sul rallentamento di USD.",
+        "en": "Gains strength on the USD slowdown."
+      },
+      "outlook": {
+        "it": "Il rallentamento di USD ha fatto prendere forza a NZD e AUD, ma niente di più ragazzi. AUDUSD è tornato in area 0.6500, ai massimi di una settimana, dopo essere sceso sotto 0.6400 il 16 dicembre. Le minute della RBA di martedì confermano il cash rate fermo al 4.85%, con rialzi e tagli entrambi possibili nel 2027.",
+        "en": "The USD slowdown gave NZD and AUD some strength, but nothing more than that, guys. AUDUSD moved back to the 0.6500 area, a one-week high, after dipping below 0.6400 on December 16. Tuesday's RBA minutes confirm the cash rate on hold at 4.85%, with both hikes and cuts possible in 2027."
+      }
+    },
+    {
+      "code": "JPY",
+      "score": 0,
+      "rating": "neutral",
+      "name": {
+        "it": "Yen giapponese",
+        "en": "Japanese Yen"
+      },
+      "short": {
+        "it": "Neutro questa settimana.",
+        "en": "Neutral this week."
+      },
+      "outlook": {
+        "it": "JPY neutro questa settimana. Dopo il rialzo della BOJ all'1.50%, giovedì Ueda ha ribadito che i tassi continueranno a salire in linea con economia e prezzi, senza dare una data. Tokyo Core CPI y/y al 3.1%, sotto il 3.2% atteso ma sopra il 2.9% precedente.",
+        "en": "JPY is neutral this week. After the BOJ's hike to 1.50%, Ueda reiterated on Thursday that rates will keep rising in line with the economy and prices, without giving a date. Tokyo Core CPI y/y came in at 3.1%, below the 3.2% expected but above the previous 2.9%."
+      }
+    },
+    {
+      "code": "USD",
+      "score": -4,
+      "rating": "nw",
+      "name": {
+        "it": "Dollaro USA",
+        "en": "US Dollar"
+      },
+      "short": {
+        "it": "Rallentamento fisiologico, seppur momentaneo.",
+        "en": "A natural, if temporary, slowdown."
+      },
+      "outlook": {
+        "it": "Rallentamento fisiologico, seppur momentaneo, di USD. CB Consumer Confidence a 92.2, ben sotto il 101.6 atteso. Final GDP q/q al 4.3% e Core PCE m/m allo 0.2%, entrambi in linea; il Core PCE annuo sale però al 3.4%, massimo da tre anni. Mercoledì alle 20:00 CET le minute della FOMC.",
+        "en": "A natural, if temporary, slowdown for USD. CB Consumer Confidence came in at 92.2, well below the 101.6 expected. Final GDP q/q at 4.3% and Core PCE m/m at 0.2% were both in line, but annual Core PCE rose to 3.4%, a three-year high. FOMC minutes on Wednesday at 20:00 CET."
+      },
+      "event": {
+        "it": "FOMC Meeting Minutes · mer 30 dic · 20:00 CET",
+        "en": "FOMC Meeting Minutes · Wed Dec 30 · 20:00 CET"
+      }
+    },
+    {
+      "code": "GBP",
+      "score": -4,
+      "rating": "nw",
+      "name": {
+        "it": "Sterlina britannica",
+        "en": "British Pound"
+      },
+      "short": {
+        "it": "Tra le più deboli.",
+        "en": "Among the weakest."
+      },
+      "outlook": {
+        "it": "GBP tra le currencies più deboli della settimana. Il GDP britannico del terzo trimestre è stato rivisto al ribasso, dallo 0.7% allo 0.6%. Pesa ancora la decisione della BOE di tenere i tassi fermi.",
+        "en": "GBP is among the weakest currencies of the week. UK third-quarter GDP was revised down from 0.7% to 0.6%. The BOE's decision to keep rates on hold is still weighing."
+      }
+    },
+    {
+      "code": "EUR",
+      "score": -4,
+      "rating": "nw",
+      "name": {
+        "it": "Euro",
+        "en": "Euro"
+      },
+      "short": {
+        "it": "Tra le più deboli.",
+        "en": "Among the weakest."
+      },
+      "outlook": {
+        "it": "EUR tra le currencies più deboli della settimana. Nemmeno il terzo rialzo dell'anno della BCE, che ha portato il tasso sui depositi al 2.75%, è bastato a dare slancio: EURUSD il 24 dicembre era in area 1.0680.",
+        "en": "EUR is among the weakest currencies of the week. Not even the ECB's third hike of the year, which took the deposit rate to 2.75%, was enough to give it momentum: EURUSD was around 1.0680 on December 24."
+      }
+    }
+  ],
+  "matrix": {
+    "EUR": {
+      "USD": 0,
+      "GBP": 0,
+      "CAD": -1,
+      "JPY": -1,
+      "AUD": -1,
+      "NZD": -1
+    },
+    "USD": {
+      "EUR": 0,
+      "GBP": 0,
+      "CAD": -1,
+      "JPY": -1,
+      "AUD": -1,
+      "NZD": -1
+    },
+    "GBP": {
+      "EUR": 0,
+      "USD": 0,
+      "CAD": -1,
+      "JPY": -1,
+      "AUD": -1,
+      "NZD": -1
+    },
+    "CAD": {
+      "EUR": 1,
+      "USD": 1,
+      "GBP": 1,
+      "JPY": 1,
+      "AUD": 0,
+      "NZD": 0
+    },
+    "JPY": {
+      "EUR": 1,
+      "USD": 1,
+      "GBP": 1,
+      "CAD": -1,
+      "AUD": -1,
+      "NZD": -1
+    },
+    "AUD": {
+      "EUR": 1,
+      "USD": 1,
+      "GBP": 1,
+      "CAD": 0,
+      "JPY": 1,
+      "NZD": 0
+    },
+    "NZD": {
+      "EUR": 1,
+      "USD": 1,
+      "GBP": 1,
+      "CAD": 0,
+      "JPY": 1,
+      "AUD": 0
+    }
+  },
+  "history": {
+    "weeks": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "scores": {
+      "USD": [
+        5,
+        -1,
+        5,
+        6,
+        6,
+        -4
+      ],
+      "JPY": [
+        5,
+        4,
+        1,
+        1,
+        4,
+        0
+      ],
+      "AUD": [
+        -6,
+        -6,
+        -3,
+        -6,
+        -2,
+        4
+      ],
+      "GBP": [
+        -4,
+        -1,
+        1,
+        1,
+        -5,
+        -4
+      ],
+      "EUR": [
+        2,
+        -1,
+        -3,
+        1,
+        -5,
+        -4
+      ],
+      "CAD": [
+        0,
+        6,
+        5,
+        -4,
+        1,
+        4
+      ],
+      "NZD": [
+        -2,
+        -1,
+        -6,
+        1,
+        1,
+        4
+      ]
+    }
+  },
+  "calendar": {
+    "intro": {
+      "it": "Nelle prossime giornate non ci sarà nulla degno di nota, se non le minute della FOMC mercoledì sera.",
+      "en": "Nothing noteworthy in the coming days, except the FOMC minutes on Wednesday evening."
+    },
+    "events": [
+      {
+        "date": "2026-12-30",
+        "time": "20:00",
+        "ccy": "USD",
+        "impact": "high",
+        "event": "FOMC Meeting Minutes",
+        "key": true
+      }
+    ]
+  },
+  "watchlist": {
+    "intro": {
+      "it": "Nessuna watchlist questa settimana: godetevi la fine del 2026 e l'inizio del 2027.",
+      "en": "No watchlist this week: enjoy the end of 2026 and the start of 2027."
+    },
+    "pairs": [],
+    "note": {
+      "it": "Godetevi la fine del 2026 e l'inizio del 2027. Nelle prossime giornate non ci sarà nulla degno di nota, se non le minute della FOMC mercoledì sera. Non ho nessuna watchlist da darvi, se non farvi tanti auguri di buon Natale: ci sentiremo con l'anno nuovo per la forza valute.",
+      "en": "Enjoy the end of 2026 and the start of 2027. Nothing noteworthy in the coming days, except the FOMC minutes on Wednesday evening. I have no watchlist to give you, only my warmest Christmas wishes: we'll be back in the new year with the currency strength."
+    }
+  },
+  "images": []
+}

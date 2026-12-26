@@ -442,7 +442,7 @@ class Report:
         w = self.D["watchlist"]
         if self.mode == "preview":
             return self.sec_open(6, t["s6"], t["s6_title"], alt=True) + \
-                self.lock("cards", cols=3, n=3, title=t["watch_locked_title"].format(n=len(w["pairs"]))) + \
+                self.lock("cards", cols=3, n=3, title=t["watch_locked_title"].format(n=len(w["pairs"])) if w["pairs"] else None) + \
                 "</div></section>"
         sc = {c["code"]: c for c in self.ccys}
         cards = ""
@@ -458,7 +458,7 @@ class Report:
         if w.get("note"):
             note = f'<div class="note rev"><span class="eyebrow">{t["note"]}</span><p>{e(self.tx(w["note"]))}</p></div>'
         return self.sec_open(6, t["s6"], t["s6_title"], self.tx(w.get("intro", "")) or None, alt=True) + \
-            f'<div class="watch">{cards}</div>{note}</div></section>'
+            (f'<div class="watch">{cards}</div>' if cards else "") + f'{note}</div></section>'
 
     def s_final(self):
         if self.mode != "preview":
